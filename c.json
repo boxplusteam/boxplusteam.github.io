@@ -1,10 +1,46 @@
 {
-            "https://www.tdtchannels.com/lists/tv.json",
-            "https://raw.githubusercontent.com/Paradise-91/ParaTV/07f1d3fb4e98a7262561b41a2790ef39c15f2cb2/playlists/samsungtvplus/group/es/es.m3u",
-            "https://raw.githubusercontent.com/JMigue85/IPTV-SV/3b013835231e1a115fc2e30e9b18bc98df1bf18b/PlutoTV.ES.m3u",
-            "https://raw.githubusercontent.com/Free-TV/IPTV/refs/heads/master/playlists/playlist_spain.m3u8",
-
-            "https://listam3u.markellinks.app/lista.m3u",
-            "https://raw.githubusercontent.com/Icastresana/lista1/main/peticiones",
-            "https://raw.githubusercontent.com//lista1/main/eventos.m3u"
+  "listas_reproduccion": [
+    {
+      "nombre": "TDTChannels",
+      "url": "https://www.tdtchannels.com/lists/tv.json",
+      "tipo": "json"
+    },
+    {
+      "nombre": "Samsung TV Plus",
+      "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/07f1d3fb4e98a7262561b41a2790ef39c15f2cb2/playlists/samsungtvplus/group/es/es.m3u",
+      "tipo": "m3u"
+    },
+    {
+      "nombre": "Pluto TV ES",
+      "url": "https://raw.githubusercontent.com/JMigue85/IPTV-SV/3b013835231e1a115fc2e30e9b18bc98df1bf18b/PlutoTV.ES.m3u",
+      "tipo": "m3u"
+    },
+    {
+      "nombre": "Free TV Spain",
+      "url": "https://raw.githubusercontent.com/Free-TV/IPTV/refs/heads/master/playlists/playlist_spain.m3u8",
+      "tipo": "m3u8"
+    },
+    {
+      "nombre": "Lista Markellinks",
+      "url": "https://listam3u.markellinks.app/lista.m3u",
+      "tipo": "m3u"
+    },
+    {
+      "nombre": "Peticiones",
+      "url": "https://raw.githubusercontent.com/Icastresana/lista1/main/peticiones",
+      "tipo": "m3u"
+    },
+    {
+      "nombre": "BoxPlus Principal",
+      "url": "https://raw.githubusercontent.com/boxplusteam/boxplusteam.github.io/refs/heads/main/c.json",
+      "tipo": "json"
+    }
+  ],
+  "agenda_eventos": [
+    {
+      "nombre": "Agenda Deportiva Principal",
+      "url": "https://raw.githubusercontent.com/Icastresana/lista1/main/eventos.m3u",
+      "tipo": "m3u"
+    }
+  ]
 }
