@@ -16,8 +16,13 @@
       "tipo": "m3u"
     },
     {
-      "nombre": "Pluto TV ES",
+      "nombre": "Pluto TV VOD ES",
       "url": "https://raw.githubusercontent.com/OwnerPlugins/pluto-tv-m3u/refs/heads/main/pluto-vod-ES.m3u",
+      "tipo": "m3u"
+    },
+        {
+      "nombre": "Pluto TV ES",
+      "url": "https://raw.githubusercontent.com/Llorchico/LG/refs/heads/main/eslg.m3u",
       "tipo": "m3u"
     },
     {
