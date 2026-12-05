@@ -17,7 +17,7 @@
     },
     {
       "nombre": "Pluto TV ES",
-      "url": "https://raw.githubusercontent.com/JMigue85/IPTV-SV/3b013835231e1a115fc2e30e9b18bc98df1bf18b/PlutoTV.ES.m3u",
+      "url": "https://raw.githubusercontent.com/OwnerPlugins/pluto-tv-m3u/refs/heads/main/pluto-vod-ES.m3u",
       "tipo": "m3u"
     },
     {
