@@ -1,5 +1,483 @@
 [
 
+{
+  "title": "Dofus: Aux trésors de Kerubim",
+  "original_title": "",
+  "year": "",
+  "genre": [],
+  "coverImage": "https://imgs.search.brave.com/byvQN_x3V1ZSJ5s7KsUbGM0k3x-C1GHkX_HnKT9mwkU/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5zZW5zY3JpdGlx/dWUuY29tL21lZGlh/LzAwMDAxMzc0ODUw/Ny8yNjB4MjIyL2Rv/ZnVzX2F1eF90cmVz/b3JzX2RlX2tlcnVi/aW0uanBn",
+  "description": "El anciano Kerubim Crépin (un Ecaflip) cuenta a su hijo adoptivo Joris las historias detrás de cada objeto mágico de su tienda, ambientadas en el Krosmoz, unos 200 años antes de los eventos del juego",
+  "episodes": [
+    {
+      "episode": 2,
+      "season": 1,
+      "title": "01  ¡El mundo de DOFUS espera a sus héroes!",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/dofus-castellano-completo/01%20%20%C2%A1El%20mundo%20de%20DOFUS%20espera%20a%20sus%20h%C3%A9roes%21.mp4"
+    },
+
+    {
+      "episode": 4,
+      "season": 1,
+      "title": "02 ¡Besos desde Amakna!",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/dofus-castellano-completo/02%20%C2%A1Besos%20desde%20Amakna%21.mp4"
+    },
+
+    {
+      "episode": 6,
+      "season": 1,
+      "title": "03 ¡Se abre la caza de los Jalatines Blancos!",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/dofus-castellano-completo/03%20%C2%A1Se%20abre%20la%20caza%20de%20los%20Jalatines%20Blancos%21.mp4"
+    },
+
+    {
+      "episode": 8,
+      "season": 1,
+      "title": "04 ¡Mamá, he encogido a los Bworks!",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/dofus-castellano-completo/04%20%C2%A1Mam%C3%A1%2C%20he%20encogido%20a%20los%20Bworks%21.mp4"
+    },
+
+    {
+      "episode": 10,
+      "season": 1,
+      "title": "05 El Crujidor siempre aplasta dos veces",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/dofus-castellano-completo/05%20El%20Crujidor%20siempre%20aplasta%20dos%20veces.mp4"
+    },
+
+    {
+      "episode": 12,
+      "season": 1,
+      "title": "06 Parque Escarahójico",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/dofus-castellano-completo/06%20Parque%20Escarah%C3%B3jico.mp4"
+    },
+    
+    {
+      "episode": 14,
+      "season": 1,
+      "title": "07 Jelly Powers",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/dofus-castellano-completo/07%20Jelly%20Powers.mp4"
+    },
+
+    {
+      "episode": 16,
+      "season": 1,
+      "title": "08 Entrevista con el Wabbit",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/dofus-castellano-completo/08%20Entrevista%20con%20el%20Wabbit.mp4"
+    },
+
+    {
+      "episode": 18,
+      "season": 1,
+      "title": "09 La noche de los troncos vivientes",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/dofus-castellano-completo/09%20La%20noche%20de%20los%20troncos%20vivientes.mp4"
+    },
+
+    {
+      "episode": 20,
+      "season": 1,
+      "title": "10 Darky Vlader y los Dragohuevos de la Muerte",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/dofus-castellano-completo/10%20Darky%20Vlader%20y%20los%20Dragohuevos%20de%20la%20Muerte.mp4"
+    },
+
+    {
+      "episode": 22,
+      "season": 1,
+      "title": "11 Moonwatch",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/dofus-castellano-completo/11%20Moonwatch.mp4"
+    },
+
+    {
+      "episode": 24,
+      "season": 1,
+      "title": "12 El Rey Cuerbok",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/dofus-castellano-completo/12%20El%20Rey%20Cuerbok.mp4"
+    },
+
+    {
+      "episode": 26,
+      "season": 1,
+      "title": "13 Bailando con Mulobos",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/dofus-castellano-completo/13%20Bailando%20con%20Mulobos.mp4"
+    },
+
+    {
+      "episode": 28,
+      "season": 1,
+      "title": "14 El beso del Dragocerdo",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/dofus-castellano-completo/14%20El%20beso%20del%20Dragocerdo.mp4"
+    },
+
+    {
+      "episode": 30,
+      "season": 1,
+      "title": "15",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/dofus-castellano-completo/15.mp4"
+    },
+
+    {
+      "episode": 32,
+      "season": 1,
+      "title": "16",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/dofus-castellano-completo/16.mp4"
+    },
+
+    {
+      "episode": 34,
+      "season": 1,
+      "title": "17",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/dofus-castellano-completo/17.mp4"
+    },
+
+    {
+      "episode": 36,
+      "season": 1,
+      "title": "18",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/dofus-castellano-completo/18.mp4"
+    },
+
+    {
+      "episode": 38,
+      "season": 1,
+      "title": "19",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/dofus-castellano-completo/19.mp4"
+    },
+
+    {
+      "episode": 40,
+      "season": 1,
+      "title": "20",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/dofus-castellano-completo/20.mp4"
+    },
+
+    {
+      "episode": 42,
+      "season": 1,
+      "title": "21",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/dofus-castellano-completo/21.mp4"
+    },
+
+    {
+      "episode": 44,
+      "season": 1,
+      "title": "22",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/dofus-castellano-completo/22.mp4"
+    },
+
+    {
+      "episode": 46,
+      "season": 1,
+      "title": "23",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/dofus-castellano-completo/23.mp4"
+    },
+
+    {
+      "episode": 48,
+      "season": 1,
+      "title": "24",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/dofus-castellano-completo/24.mp4"
+    },
+
+    {
+      "episode": 50,
+      "season": 1,
+      "title": "25",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/dofus-castellano-completo/25.mp4"
+    },
+
+    {
+      "episode": 52,
+      "season": 1,
+      "title": "26",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/dofus-castellano-completo/26.mp4"
+    },
+
+    {
+      "episode": 54,
+      "season": 1,
+      "title": "27",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/dofus-castellano-completo/27.mp4"
+    },
+
+    {
+      "episode": 56,
+      "season": 1,
+      "title": "28",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/dofus-castellano-completo/28.mp4"
+    },
+
+    {
+      "episode": 58,
+      "season": 1,
+      "title": "29",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/dofus-castellano-completo/29.mp4"
+    },
+
+    {
+      "episode": 60,
+      "season": 1,
+      "title": "30",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/dofus-castellano-completo/30.mp4"
+    },
+
+    {
+      "episode": 62,
+      "season": 1,
+      "title": "31",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/dofus-castellano-completo/31.mp4"
+    },
+
+    {
+      "episode": 64,
+      "season": 1,
+      "title": "32",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/dofus-castellano-completo/32.mp4"
+    },
+
+    {
+      "episode": 66,
+      "season": 1,
+      "title": "33",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/dofus-castellano-completo/33.mp4"
+    },
+
+    {
+      "episode": 68,
+      "season": 1,
+      "title": "34",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/dofus-castellano-completo/34.mp4"
+    },
+
+    {
+      "episode": 70,
+      "season": 1,
+      "title": "35",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/dofus-castellano-completo/35.mp4"
+    },
+
+    {
+      "episode": 72,
+      "season": 1,
+      "title": "36",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/dofus-castellano-completo/36.mp4"
+    },
+
+    {
+      "episode": 74,
+      "season": 1,
+      "title": "37",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/dofus-castellano-completo/37.mp4"
+    },
+  
+    {
+      "episode": 76,
+      "season": 1,
+      "title": "38",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/dofus-castellano-completo/38.mp4"
+    },
+   
+    {
+      "episode": 78,
+      "season": 1,
+      "title": "39",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/dofus-castellano-completo/39.mp4"
+    },
+
+    {
+      "episode": 80,
+      "season": 1,
+      "title": "40",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/dofus-castellano-completo/40.mp4"
+    },
+
+    {
+      "episode": 82,
+      "season": 1,
+      "title": "41",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/dofus-castellano-completo/41.mp4"
+    },
+
+    {
+      "episode": 84,
+      "season": 1,
+      "title": "42",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/dofus-castellano-completo/42.mp4"
+    },
+
+    {
+      "episode": 86,
+      "season": 1,
+      "title": "43",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/dofus-castellano-completo/43.mp4"
+    },
+
+    {
+      "episode": 88,
+      "season": 1,
+      "title": "44",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/dofus-castellano-completo/44.mp4"
+    },
+
+    {
+      "episode": 90,
+      "season": 1,
+      "title": "45",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/dofus-castellano-completo/45.mp4"
+    },
+    
+    {
+      "episode": 92,
+      "season": 1,
+      "title": "46",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/dofus-castellano-completo/46.mp4"
+    },
+
+    {
+      "episode": 94,
+      "season": 1,
+      "title": "47",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/dofus-castellano-completo/47.mp4"
+    },
+
+    {
+      "episode": 96,
+      "season": 1,
+      "title": "48",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/dofus-castellano-completo/48.mp4"
+    },
+
+    {
+      "episode": 98,
+      "season": 1,
+      "title": "49",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/dofus-castellano-completo/49.mp4"
+    },
+
+    {
+      "episode": 100,
+      "season": 1,
+      "title": "50",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/dofus-castellano-completo/50.mp4"
+    },
+
+    {
+      "episode": 102,
+      "season": 1,
+      "title": "51",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/dofus-castellano-completo/51.mp4"
+    },
+
+    {
+      "episode": 104,
+      "season": 1,
+      "title": "52",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/dofus-castellano-completo/52.mp4"
+    }
+  ]
+},
+
   {
   "title": "CODE LYOKO",
   "original_title": "",
