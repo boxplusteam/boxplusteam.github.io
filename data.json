@@ -1,6 +1,435 @@
 [
 
   {
+  "title": "Lockie Leonard",
+  "original_title": "",
+  "year": 2000,
+  "genre": [
+    "comedia"
+  ],
+  "coverImage": "https://imgs.search.brave.com/dwdVOxOg1MaejUBgRReyWyVNQKj0hnRPHfKzix5iMOg/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMuanVzdHdhdGNo/LmNvbS9iYWNrZHJv/cC8yOTU4NTQxMjEv/czY0MC9sb2NraWUt/bGVvbmFyZC5qcGc",
+  "description": "Lockie Leonard es una serie de televisión infantil australiana de comedia-drama, creada a partir de la trilogía de libros del escritor Tim Winton. ⁠ Sigue a Lockie, un chico amante del surf, que se muda con su familia a Angelus, un pequeño pueblo costero de Australia Occidental, donde enfrenta su primer año de instituto, nuevos amigos y su amor por Vicki Streeton.",
+  "episodes": [
+    {
+      "episode": 1,
+      "season": 1,
+      "title": "El Torpedo Humano",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/lockie-leonard-espanol-latino-2007/Lockie%20Leonard%20-%201x01%20-%20El%20Torpedo%20Humano.mp4"
+    },
+    {
+      "episode": 2,
+      "season": 1,
+      "title": "Lunes Tormentosos",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/lockie-leonard-espanol-latino-2007/Lockie%20Leonard%20-%201x02%20-%20Lunes%20Tormentosos.mp4"
+    },
+    {
+      "episode": 3,
+      "season": 1,
+      "title": "Lockie se Acobarda",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/lockie-leonard-espanol-latino-2007/Lockie%20Leonard%20-%201x03%20-%20Lockie%20se%20Acobarda.mp4"
+    },
+    {
+      "episode": 4,
+      "season": 1,
+      "title": "Hacer o No Hacer Trampa",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/lockie-leonard-espanol-latino-2007/Lockie%20Leonard%20-%201x04%20-%20Hacer%20o%20No%20Hacer%20Trampa.mp4"
+    },
+    {
+      "episode": 5,
+      "season": 1,
+      "title": "Cyril",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/lockie-leonard-espanol-latino-2007/Lockie%20Leonard%20-%201x05%20-%20Cyril.mp4"
+    },
+    {
+      "episode": 6,
+      "season": 1,
+      "title": "La Fuente",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/lockie-leonard-espanol-latino-2007/Lockie%20Leonard%20-%201x06%20-%20La%20Fuente.mp4"
+    },
+    {
+      "episode": 7,
+      "season": 1,
+      "title": "El Partido del Día",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/lockie-leonard-espanol-latino-2007/Lockie%20Leonard%20-%201x07%20-%20El%20Partido%20del%20D%C3%ADa.mp4"
+    },
+    {
+      "episode": 8,
+      "season": 1,
+      "title": "Los Detalles",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/lockie-leonard-espanol-latino-2007/Lockie%20Leonard%20-%201x08%20-%20Los%20Detalles.mp4"
+    },
+    {
+      "episode": 9,
+      "season": 1,
+      "title": "Genes Extraños",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/lockie-leonard-espanol-latino-2007/Lockie%20Leonard%20-%201x09%20-%20Genes%20Extra%C3%B1os.mp4"
+    },
+    {
+      "episode": 10,
+      "season": 1,
+      "title": "Milagros",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/lockie-leonard-espanol-latino-2007/Lockie%20Leonard%20-%201x10%20-%20Milagros.mp4"
+    },
+    {
+      "episode": 11,
+      "season": 1,
+      "title": "La X Marca el Punto",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/lockie-leonard-espanol-latino-2007/Lockie%20Leonard%20-%201x11%20-%20La%20X%20Marca%20el%20Punto.mp4"
+    },
+    {
+      "episode": 12,
+      "season": 1,
+      "title": "Días de Perro",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/lockie-leonard-espanol-latino-2007/Lockie%20Leonard%20-%201x12%20-%20D%C3%ADas%20de%20Perro.mp4"
+    },
+    {
+      "episode": 13,
+      "season": 1,
+      "title": "No Eres Tú, Soy Yo",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/lockie-leonard-espanol-latino-2007/Lockie%20Leonard%20-%201x13%20-%20No%20Eres%20T%C3%BA%2C%20Soy%20Yo.mp4"
+    },
+    {
+      "episode": 14,
+      "season": 1,
+      "title": "Poesía Pura",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/lockie-leonard-espanol-latino-2007/Lockie%20Leonard%20-%201x14%20-%20Poes%C3%ADa%20Pura.mp4"
+    },
+    {
+      "episode": 15,
+      "season": 1,
+      "title": "La Escalera del Amor",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/lockie-leonard-espanol-latino-2007/Lockie%20Leonard%20-%201x15%20-%20La%20Escalera%20del%20Amor.mp4"
+    },
+    {
+      "episode": 16,
+      "season": 1,
+      "title": "Hermanos",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/lockie-leonard-espanol-latino-2007/Lockie%20Leonard%20-%201x16%20-%20Hermanos.mp4"
+    },
+    {
+      "episode": 17,
+      "season": 1,
+      "title": "Rata de Pantano",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/lockie-leonard-espanol-latino-2007/Lockie%20Leonard%20-%201x17%20-%20Rata%20de%20Pantano.mp4"
+    },
+    {
+      "episode": 18,
+      "season": 1,
+      "title": "Enfrenta el Miedo",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/lockie-leonard-espanol-latino-2007/Lockie%20Leonard%20-%201x18%20-%20Enfrenta%20el%20Miedo.mp4"
+    },
+    {
+      "episode": 19,
+      "season": 1,
+      "title": "Lockie se Come el Pastel",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/lockie-leonard-espanol-latino-2007/Lockie%20Leonard%20-%201x19%20-%20Lockie%20se%20Come%20el%20Pastel.mp4"
+    },
+    {
+      "episode": 20,
+      "season": 1,
+      "title": "El Tiempo Corre",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/lockie-leonard-espanol-latino-2007/Lockie%20Leonard%20-%201x20%20-%20El%20Tiempo%20Corre.mp4"
+    },
+    {
+      "episode": 21,
+      "season": 1,
+      "title": "La Colina Zig Zag",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/lockie-leonard-espanol-latino-2007/Lockie%20Leonard%20-%201x21%20-%20La%20Colina%20Zig%20Zag.mp4"
+    },
+    {
+      "episode": 22,
+      "season": 1,
+      "title": "Ángeles y Monstruos",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/lockie-leonard-espanol-latino-2007/Lockie%20Leonard%20-%201x22%20-%20%C3%81ngeles%20y%20Monstruos.mp4"
+    },
+    {
+      "episode": 23,
+      "season": 1,
+      "title": "Aniquiladores del Aburrimiento",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/lockie-leonard-espanol-latino-2007/Lockie%20Leonard%20-%201x23%20-%20Aniquiladores%20del%20Aburrimiento.mp4"
+    },
+    {
+      "episode": 24,
+      "season": 1,
+      "title": "Barry Hace Pop",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/lockie-leonard-espanol-latino-2007/Lockie%20Leonard%20-%201x24%20-%20Barry%20Hace%20Pop.mp4"
+    },
+    {
+      "episode": 25,
+      "season": 1,
+      "title": "El Efecto Dominó",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/lockie-leonard-espanol-latino-2007/Lockie%20Leonard%20-%201x25%20-%20El%20Efecto%20Domin%C3%B3.mp4"
+    },
+    {
+      "episode": 26,
+      "season": 1,
+      "title": "Alegría para el Mundo",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/lockie-leonard-espanol-latino-2007/Lockie%20Leonard%20-%201x26%20-%20Alegr%C3%ADa%20para%20el%20Mundo.mp4"
+    },
+    {
+      "episode": 1,
+      "season": 2,
+      "title": "Nuevo y Mejorado",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/lockie-leonard-espanol-latino-2007/Lockie%20Leonard%20-%202x01%20-%20Nuevo%20y%20Mejorado.mp4"
+    },
+    {
+      "episode": 2,
+      "season": 2,
+      "title": "El Factor X",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/lockie-leonard-espanol-latino-2007/Lockie%20Leonard%20-%202x02%20-%20El%20Factor%20X.mp4"
+    },
+    {
+      "episode": 3,
+      "season": 2,
+      "title": "Problemas Burbujeantes",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/lockie-leonard-espanol-latino-2007/Lockie%20Leonard%20-%202x03%20-%20Problemas%20Burbujeantes.mp4"
+    },
+    {
+      "episode": 4,
+      "season": 2,
+      "title": "Elige un Ganador",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/lockie-leonard-espanol-latino-2007/Lockie%20Leonard%20-%202x04%20-%20Elige%20un%20Ganador.mp4"
+    },
+    {
+      "episode": 5,
+      "season": 2,
+      "title": "Mapa de Vida.ia",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/lockie-leonard-espanol-latino-2007/Lockie%20Leonard%20-%202x05%20-%20Mapa%20de%20Vida.ia.mp4"
+    },
+    {
+      "episode": 6,
+      "season": 2,
+      "title": "Eclipse Total.ia",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/lockie-leonard-espanol-latino-2007/Lockie%20Leonard%20-%202x06%20-%20Eclipse%20Total.ia.mp4"
+    },
+    {
+      "episode": 7,
+      "season": 2,
+      "title": "El Silencio de las Ranas.ia",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/lockie-leonard-espanol-latino-2007/Lockie%20Leonard%20-%202x07%20-%20El%20Silencio%20de%20las%20Ranas.ia.mp4"
+    },
+    {
+      "episode": 8,
+      "season": 2,
+      "title": "La Era de la Información.ia",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/lockie-leonard-espanol-latino-2007/Lockie%20Leonard%20-%202x08%20-%20La%20Era%20de%20la%20Informaci%C3%B3n.ia.mp4"
+    },
+    {
+      "episode": 9,
+      "season": 2,
+      "title": "Tiempo y Marea.ia",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/lockie-leonard-espanol-latino-2007/Lockie%20Leonard%20-%202x09%20-%20Tiempo%20y%20Marea.ia.mp4"
+    },
+    {
+      "episode": 10,
+      "season": 2,
+      "title": "Esas Cosas Pasan.ia",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/lockie-leonard-espanol-latino-2007/Lockie%20Leonard%20-%202x10%20-%20Esas%20Cosas%20Pasan.ia.mp4"
+    },
+    {
+      "episode": 11,
+      "season": 2,
+      "title": "Aceite de Piel de Serpiente.ia",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/lockie-leonard-espanol-latino-2007/Lockie%20Leonard%20-%202x11%20-%20Aceite%20de%20Piel%20de%20Serpiente.ia.mp4"
+    },
+    {
+      "episode": 12,
+      "season": 2,
+      "title": "Las Grandes Preguntas.ia",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/lockie-leonard-espanol-latino-2007/Lockie%20Leonard%20-%202x12%20-%20Las%20Grandes%20Preguntas.ia.mp4"
+    },
+    {
+      "episode": 13,
+      "season": 2,
+      "title": "La Fiesta.ia",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/lockie-leonard-espanol-latino-2007/Lockie%20Leonard%20-%202x13%20-%20La%20Fiesta.ia.mp4"
+    },
+    {
+      "episode": 14,
+      "season": 2,
+      "title": "La Sirena.ia",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/lockie-leonard-espanol-latino-2007/Lockie%20Leonard%20-%202x14%20-%20La%20Sirena.ia.mp4"
+    },
+    {
+      "episode": 15,
+      "season": 2,
+      "title": "La Cabeza del Equipo.ia",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/lockie-leonard-espanol-latino-2007/Lockie%20Leonard%20-%202x15%20-%20La%20Cabeza%20del%20Equipo.ia.mp4"
+    },
+    {
+      "episode": 16,
+      "season": 2,
+      "title": "Cura para las Picaduras.ia",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/lockie-leonard-espanol-latino-2007/Lockie%20Leonard%20-%202x16%20-%20Cura%20para%20las%20Picaduras.ia.mp4"
+    },
+    {
+      "episode": 17,
+      "season": 2,
+      "title": "Un Momento Musical.ia",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/lockie-leonard-espanol-latino-2007/Lockie%20Leonard%20-%202x17%20-%20Un%20Momento%20Musical.ia.mp4"
+    },
+    {
+      "episode": 18,
+      "season": 2,
+      "title": "Riendo con los Leonard.ia",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/lockie-leonard-espanol-latino-2007/Lockie%20Leonard%20-%202x18%20-%20Riendo%20con%20los%20Leonard.ia.mp4"
+    },
+    {
+      "episode": 19,
+      "season": 2,
+      "title": "Aliens en Angelus.ia",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/lockie-leonard-espanol-latino-2007/Lockie%20Leonard%20-%202x19%20-%20Aliens%20en%20Angelus.ia.mp4"
+    },
+    {
+      "episode": 20,
+      "season": 2,
+      "title": "Tesoro Enterrado.ia",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/lockie-leonard-espanol-latino-2007/Lockie%20Leonard%20-%202x20%20-%20Tesoro%20Enterrado.ia.mp4"
+    },
+    {
+      "episode": 21,
+      "season": 2,
+      "title": "El Segundo Mejor del Espectáculo.ia",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/lockie-leonard-espanol-latino-2007/Lockie%20Leonard%20-%202x21%20-%20El%20Segundo%20Mejor%20del%20Espect%C3%A1culo.ia.mp4"
+    },
+    {
+      "episode": 22,
+      "season": 2,
+      "title": "Yo, el Monstruo.ia",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/lockie-leonard-espanol-latino-2007/Lockie%20Leonard%20-%202x22%20-%20Yo%2C%20el%20Monstruo.ia.mp4"
+    },
+    {
+      "episode": 23,
+      "season": 2,
+      "title": "Trixie Quiere Parrandear.ia",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/lockie-leonard-espanol-latino-2007/Lockie%20Leonard%20-%202x23%20-%20Trixie%20Quiere%20Parrandear.ia.mp4"
+    },
+    {
+      "episode": 24,
+      "season": 2,
+      "title": "No Hay Tormenta Menos Perfecta.ia",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/lockie-leonard-espanol-latino-2007/Lockie%20Leonard%20-%202x24%20-%20No%20Hay%20Tormenta%20Menos%20Perfecta.ia.mp4"
+    },
+    {
+      "episode": 25,
+      "season": 2,
+      "title": "Crímenes de los Desalmados.ia",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/lockie-leonard-espanol-latino-2007/Lockie%20Leonard%20-%202x25%20-%20Cr%C3%ADmenes%20de%20los%20Desalmados.ia.mp4"
+    },
+    {
+      "episode": 26,
+      "season": 2,
+      "title": "Leyenda",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/lockie-leonard-espanol-latino-2007/Lockie%20Leonard%20-%202x26%20-%20Leyenda.mp4"
+    }
+  ]
+},
+
+  {
   "title": "Your Name / Kimi no Na wa",
   "description": "Taki, un estudiante de Tokio, y Mitsuha, una chica de un pueblo rural, descubren que intercambian sus cuerpos mientras duermen y deben comunicarse mediante notas",
   "genre": [
