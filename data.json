@@ -2,6 +2,410 @@
 
 
   {
+  "title": "Las aventuras de Tom Sawyer",
+  "original_title": "",
+  "year": "",
+  "genre": [],
+  "coverImage": "https://imgs.search.brave.com/KB6PWduEcQppb6ibGy_8_BMOtjdyV5IOH9BkXrAAETA/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL1Mv/cHYtdGFyZ2V0LWlt/YWdlcy8yZDA0MDNk/YWRjZjQ0YTdlYTYz/ZTJkMzRiODFjMjQ3/MTAwYjE5YTdmNzMw/NDZjZmZkNDVmYTk1/Njk5ZDY2NGE3Lmpw/Zw",
+  "description": "La serie se refiere a Las aventuras de Tom Sawyer (トム・ソーヤーの冒険), un anime japonés de 49 episodios de 26 minutos producido por Nippon Animation y dirigido por Hiroshi Saitō, emitido del 6 de enero al 28 de diciembre de 1980 en Fuji TV. ⁠ Es una adaptación de la novela homónima de Mark Twain y forma parte del bloque infantil World Masterpiece Theater (Meisaku) del estudio",
+  "episodes": [
+    {
+      "episode": 1,
+      "season": 0,
+      "title": "Mi Amigo Huck [2KLdKiXmujE]",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/las-peripecias-de-tomusoya/01%20-%20Mi%20Amigo%20Huck%20[2KLdKiXmujE].mp4"
+    },
+    {
+      "episode": 2,
+      "season": 0,
+      "title": "Un Castigo Divertido [gR__iHvo1A8]",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/las-peripecias-de-tomusoya/02%20-%20Un%20Castigo%20Divertido%20[gR__iHvo1A8].mp4"
+    },
+    {
+      "episode": 3,
+      "season": 0,
+      "title": "Amor a primera vista [hIAgUxvkRJ4]",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/las-peripecias-de-tomusoya/03%20-%20Amor%20a%20primera%20vista%20[hIAgUxvkRJ4].mp4"
+    },
+    {
+      "episode": 4,
+      "season": 0,
+      "title": "El Hechizo [i-0_6LGvFic]",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/las-peripecias-de-tomusoya/04%20-%20El%20Hechizo%20[i-0_6LGvFic].mp4"
+    },
+    {
+      "episode": 5,
+      "season": 0,
+      "title": "Becky No Me Recuerda [3QNWiuzz4zc]",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/las-peripecias-de-tomusoya/05%20-%20Becky%20No%20Me%20Recuerda%20[3QNWiuzz4zc].mp4"
+    },
+    {
+      "episode": 6,
+      "season": 0,
+      "title": "Huck El Arquitecto [_QW6okzP9Vw]",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/las-peripecias-de-tomusoya/06%20-%20Huck%20El%20Arquitecto%20[_QW6okzP9Vw].mp4"
+    },
+    {
+      "episode": 7,
+      "season": 0,
+      "title": "El Rival [g3PN9BjBiTk]",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/las-peripecias-de-tomusoya/07%20-%20El%20Rival%20[g3PN9BjBiTk].mp4"
+    },
+    {
+      "episode": 8,
+      "season": 0,
+      "title": "A Toda Máquina [XrlLs_IHpmg]",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/las-peripecias-de-tomusoya/08%20-%20A%20Toda%20M%C3%A1quina%20[XrlLs_IHpmg].mp4"
+    },
+    {
+      "episode": 9,
+      "season": 0,
+      "title": "La tía Polly Está Enferma [gpubUFNJf0k]",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/las-peripecias-de-tomusoya/09%20-%20La%20t%C3%ADa%20Polly%20Est%C3%A1%20Enferma%20[gpubUFNJf0k].mp4"
+    },
+    {
+      "episode": 0,
+      "season": 1,
+      "title": "Joe El Indio [ygi_X9tCLYU]",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/las-peripecias-de-tomusoya/10%20-%20Joe%20El%20Indio%20[ygi_X9tCLYU].mp4"
+    },
+    {
+      "episode": 1,
+      "season": 1,
+      "title": "La Búsqueda Del Tesoro [S5pkd_kXTZQ]",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/las-peripecias-de-tomusoya/11%20-%20La%20B%C3%BAsqueda%20Del%20Tesoro%20[S5pkd_kXTZQ].mp4"
+    },
+    {
+      "episode": 2,
+      "season": 1,
+      "title": "Becky Está Celosa [fuVNkkcYbVU]",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/las-peripecias-de-tomusoya/12%20-%20Becky%20Est%C3%A1%20Celosa%20[fuVNkkcYbVU].mp4"
+    },
+    {
+      "episode": 3,
+      "season": 1,
+      "title": "Tom Y Los Piratas [FuQ6NZIvxbI]",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/las-peripecias-de-tomusoya/13%20-%20Tom%20Y%20Los%20Piratas%20[FuQ6NZIvxbI].mp4"
+    },
+    {
+      "episode": 4,
+      "season": 1,
+      "title": "Los Piratas No Van A La Escuela [aAmSX4UkHJA]",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/las-peripecias-de-tomusoya/14%20-%20Los%20Piratas%20No%20Van%20A%20La%20Escuela%20[aAmSX4UkHJA].mp4"
+    },
+    {
+      "episode": 5,
+      "season": 1,
+      "title": "Pobre Tía Polly [iByusx9sbq8]",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/las-peripecias-de-tomusoya/15%20-%20Pobre%20T%C3%ADa%20Polly%20[iByusx9sbq8].mp4"
+    },
+    {
+      "episode": 6,
+      "season": 1,
+      "title": "El Funeral [58Ix6q-NGKc]",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/las-peripecias-de-tomusoya/16%20-%20El%20Funeral%20[58Ix6q-NGKc].mp4"
+    },
+    {
+      "episode": 7,
+      "season": 1,
+      "title": "De Regreso A La Escuela [ZejQ8qLntZ0]",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/las-peripecias-de-tomusoya/17%20-%20De%20Regreso%20A%20La%20Escuela%20[ZejQ8qLntZ0].mp4"
+    },
+    {
+      "episode": 8,
+      "season": 1,
+      "title": "Una Reconciliación Dolorosa [E-fJgw55AAY]",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/las-peripecias-de-tomusoya/18%20-%20Una%20Reconciliaci%C3%B3n%20Dolorosa%20[E-fJgw55AAY].mp4"
+    },
+    {
+      "episode": 9,
+      "season": 1,
+      "title": "La Competencia [38WQdFAt_jk]",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/las-peripecias-de-tomusoya/19%20-%20%20La%20Competencia%20[38WQdFAt_jk].mp4"
+    },
+    {
+      "episode": 0,
+      "season": 2,
+      "title": "El Secreto Del Profesor [tUbxaKnw6dc]",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/las-peripecias-de-tomusoya/20%20-%20El%20Secreto%20Del%20Profesor%20[tUbxaKnw6dc].mp4"
+    },
+    {
+      "episode": 1,
+      "season": 2,
+      "title": "Las Vacaciones [xT2yneiAb_E]",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/las-peripecias-de-tomusoya/21%20-%20Las%20Vacaciones%20[xT2yneiAb_E].mp4"
+    },
+    {
+      "episode": 2,
+      "season": 2,
+      "title": "La Medicina [xJt_CP8KfPg]",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/las-peripecias-de-tomusoya/22%20-%20La%20Medicina%20[xJt_CP8KfPg].mp4"
+    },
+    {
+      "episode": 3,
+      "season": 2,
+      "title": "Un Día De Pesca [hHArObEUFuU]",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/las-peripecias-de-tomusoya/23%20-%20Un%20D%C3%ADa%20De%20Pesca%20[hHArObEUFuU].mp4"
+    },
+    {
+      "episode": 4,
+      "season": 2,
+      "title": "La Adopción [2fadb_57FEw]",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/las-peripecias-de-tomusoya/24%20-%20La%20Adopci%C3%B3n%20[2fadb_57FEw].mp4"
+    },
+    {
+      "episode": 5,
+      "season": 2,
+      "title": "El Campeón [hwGHfyRLpO0]",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/las-peripecias-de-tomusoya/25%20-%20El%20Campe%C3%B3n%20[hwGHfyRLpO0].mp4"
+    },
+    {
+      "episode": 6,
+      "season": 2,
+      "title": "La Pequeña Actriz [yzAogy6BZgY]",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/las-peripecias-de-tomusoya/26%20-%20La%20Peque%C3%B1a%20Actriz%20[yzAogy6BZgY].mp4"
+    },
+    {
+      "episode": 7,
+      "season": 2,
+      "title": "Arriba El Telón [n5W0t49Rh-M]",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/las-peripecias-de-tomusoya/27%20-%20Arriba%20El%20Tel%C3%B3n%20[n5W0t49Rh-M].mp4"
+    },
+    {
+      "episode": 8,
+      "season": 2,
+      "title": "Salvemos A Riseta [VVASTqRjOPs]",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/las-peripecias-de-tomusoya/28%20-%20Salvemos%20A%20Riseta%20[VVASTqRjOPs].mp4"
+    },
+    {
+      "episode": 9,
+      "season": 2,
+      "title": "Un Triste Adios [2tglt_HrsgE]",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/las-peripecias-de-tomusoya/29%20-%20Un%20Triste%20Adios%20[2tglt_HrsgE].mp4"
+    },
+    {
+      "episode": 0,
+      "season": 3,
+      "title": "El Padre De Huck [zmr6JUyUBL4]",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/las-peripecias-de-tomusoya/30%20-%20El%20Padre%20De%20Huck%20[zmr6JUyUBL4].mp4"
+    },
+    {
+      "episode": 1,
+      "season": 3,
+      "title": "El Candelabro [eA6g8aV0Fto]",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/las-peripecias-de-tomusoya/31%20-%20El%20Candelabro%20[eA6g8aV0Fto].mp4"
+    },
+    {
+      "episode": 2,
+      "season": 3,
+      "title": "La Fiebre Del Oro [01TaI46xfwg]",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/las-peripecias-de-tomusoya/32%20-%20La%20Fiebre%20Del%20Oro%20[01TaI46xfwg].mp4"
+    },
+    {
+      "episode": 3,
+      "season": 3,
+      "title": "Hacia La Libertad [vcSS7RyD1qY]",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/las-peripecias-de-tomusoya/33%20-%20Hacia%20La%20Libertad%20[vcSS7RyD1qY].mp4"
+    },
+    {
+      "episode": 4,
+      "season": 3,
+      "title": "El Globo [0zGeBqPqAWc]",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/las-peripecias-de-tomusoya/34%20-%20El%20Globo%20[0zGeBqPqAWc].mp4"
+    },
+    {
+      "episode": 5,
+      "season": 3,
+      "title": "Me Gustaría Volar [LGTxwOwDP0M]",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/las-peripecias-de-tomusoya/35%20-%20Me%20Gustar%C3%ADa%20Volar%20[LGTxwOwDP0M].mp4"
+    },
+    {
+      "episode": 6,
+      "season": 3,
+      "title": "El Globo Volará [lX7z2N-760U]",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/las-peripecias-de-tomusoya/36%20-%20El%20Globo%20Volar%C3%A1%20[lX7z2N-760U].mp4"
+    },
+    {
+      "episode": 7,
+      "season": 3,
+      "title": "La Partida [ESAITnei0-o]",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/las-peripecias-de-tomusoya/37%20-%20La%20Partida%20[ESAITnei0-o].mp4"
+    },
+    {
+      "episode": 8,
+      "season": 3,
+      "title": "El Cementerio [usjSI9hkAfs]",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/las-peripecias-de-tomusoya/38%20-%20El%20Cementerio%20[usjSI9hkAfs].mp4"
+    },
+    {
+      "episode": 9,
+      "season": 3,
+      "title": "Remordimiento De Conciencia [yXc_8g5ynRk]",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/las-peripecias-de-tomusoya/39%20-%20Remordimiento%20De%20Conciencia%20[yXc_8g5ynRk].mp4"
+    },
+    {
+      "episode": 0,
+      "season": 4,
+      "title": "El Juicio De Muff Potter [ZtXKY4y8lu8]",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/las-peripecias-de-tomusoya/40%20-%20El%20Juicio%20De%20Muff%20Potter%20[ZtXKY4y8lu8].mp4"
+    },
+    {
+      "episode": 1,
+      "season": 4,
+      "title": "La Búsqueda [2vMrjEYwnQA]",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/las-peripecias-de-tomusoya/41%20-%20La%20B%C3%BAsqueda%20[2vMrjEYwnQA].mp4"
+    },
+    {
+      "episode": 2,
+      "season": 4,
+      "title": "El Intruso [4uRka6b3feQ]",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/las-peripecias-de-tomusoya/42%20-%20El%20Intruso%20[4uRka6b3feQ].mp4"
+    },
+    {
+      "episode": 3,
+      "season": 4,
+      "title": "Vi Un Caballo Blanco [KTxK0YKsSns]",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/las-peripecias-de-tomusoya/43%20-%20Vi%20Un%20Caballo%20Blanco%20[KTxK0YKsSns].mp4"
+    },
+    {
+      "episode": 4,
+      "season": 4,
+      "title": "La Captura De Relámpago [lHWH9ECgzhQ]",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/las-peripecias-de-tomusoya/44%20-%20La%20Captura%20De%20Rel%C3%A1mpago%20[lHWH9ECgzhQ].mp4"
+    },
+    {
+      "episode": 5,
+      "season": 4,
+      "title": "El Caballo Salvaje [dMazRxKQ8Xo]",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/las-peripecias-de-tomusoya/45%20-%20El%20Caballo%20Salvaje%20[dMazRxKQ8Xo].mp4"
+    },
+    {
+      "episode": 6,
+      "season": 4,
+      "title": "El Tesoro [UXz1U9ypAjs]",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/las-peripecias-de-tomusoya/46%20-%20El%20Tesoro%20[UXz1U9ypAjs].mp4"
+    },
+    {
+      "episode": 7,
+      "season": 4,
+      "title": "La Cueva De MacDougal (Parte1) [1UyU3OswEt8]",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/las-peripecias-de-tomusoya/47%20-%20La%20Cueva%20De%20MacDougal%20(Parte1)%20[1UyU3OswEt8].mp4"
+    },
+    {
+      "episode": 8,
+      "season": 4,
+      "title": "La Cueva De MacDougal (Parte2) [-wnfNrrlLoY]",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/las-peripecias-de-tomusoya/48%20-%20La%20Cueva%20De%20MacDougal%20(Parte2)%20[-wnfNrrlLoY].mp4"
+    },
+    {
+      "episode": 9,
+      "season": 4,
+      "title": "Se Acabaron Las Vacaciones [Mq3S6zSVl6M]",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/las-peripecias-de-tomusoya/49%20-%20Se%20Acabaron%20Las%20Vacaciones%20[Mq3S6zSVl6M].mp4"
+    }
+  ]
+},
+
+
+  {
   "title": "Wind Breaker",
   "original_title": "",
   "year": 2025,
