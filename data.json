@@ -1,4 +1,245 @@
 [
+
+
+  {
+  "title": "Wind Breaker",
+  "original_title": "",
+  "year": 2025,
+  "genre": [
+    "acción comedia"
+  ],
+  "coverImage": "https://imgs.search.brave.com/RhoUQjFy_jA836cs27xrljKLo7Oml0vuDsscnPUpwgA/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly80a3dh/bGxwYXBlcnMuY29t/L2ltYWdlcy93YWxs/cy90aHVtYnMvMTg4/MTUuanBn",
+  "description": "Wind Breaker es una serie de anime de acción y comedia escolar producida por CloverWorks y dirigida por Toshifumi Akai, basada en el manga homónimo de Satoru Nii. ⁠ La historia sigue a Haruka Sakura, un estudiante recién llegado a la preparatoria Furin —famosa por sus matones— que descubre que sus compañeros forman el grupo «Bofurin», dedicado a proteger su ciudad de bandas y maleantes.",
+  "episodes": [
+
+    {
+      "episode": 2,
+      "season": 1,
+      "title": "Wind Breaker S01 E01",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/wind-breaker-lat/Wind%20Breaker%20S01%20E01.mp4"
+    },
+
+    {
+      "episode": 4,
+      "season": 1,
+      "title": "Wind Breaker S01 E02",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/wind-breaker-lat/Wind%20Breaker%20S01%20E02.mp4"
+    },
+
+    {
+      "episode": 6,
+      "season": 1,
+      "title": "Wind Breaker S01 E03",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/wind-breaker-lat/Wind%20Breaker%20S01%20E03.mp4"
+    },
+
+    {
+      "episode": 8,
+      "season": 1,
+      "title": "Wind Breaker S01 E04",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/wind-breaker-lat/Wind%20Breaker%20S01%20E04.mp4"
+    },
+
+    {
+      "episode": 10,
+      "season": 1,
+      "title": "Wind Breaker S01 E05",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/wind-breaker-lat/Wind%20Breaker%20S01%20E05.mp4"
+    },
+
+    {
+      "episode": 12,
+      "season": 1,
+      "title": "Wind Breaker S01 E06",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/wind-breaker-lat/Wind%20Breaker%20S01%20E06.mp4"
+    },
+
+    {
+      "episode": 14,
+      "season": 1,
+      "title": "Wind Breaker S01 E07",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/wind-breaker-lat/Wind%20Breaker%20S01%20E07.mp4"
+    },
+
+    {
+      "episode": 16,
+      "season": 1,
+      "title": "Wind Breaker S01 E08",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/wind-breaker-lat/Wind%20Breaker%20S01%20E08.mp4"
+    },
+
+    {
+      "episode": 18,
+      "season": 1,
+      "title": "Wind Breaker S01 E09",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/wind-breaker-lat/Wind%20Breaker%20S01%20E09.mp4"
+    },
+
+    {
+      "episode": 20,
+      "season": 1,
+      "title": "Wind Breaker S01 E10",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/wind-breaker-lat/Wind%20Breaker%20S01%20E10.mp4"
+    },
+
+    {
+      "episode": 22,
+      "season": 1,
+      "title": "Wind Breaker S01 E11",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/wind-breaker-lat/Wind%20Breaker%20S01%20E11.mp4"
+    },
+
+    {
+      "episode": 24,
+      "season": 1,
+      "title": "Wind Breaker S01 E12",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/wind-breaker-lat/Wind%20Breaker%20S01%20E12.mp4"
+    },
+
+    {
+      "episode": 26,
+      "season": 1,
+      "title": "Wind Breaker S01 E13",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/wind-breaker-lat/Wind%20Breaker%20S01%20E13.mp4"
+    },
+
+    {
+      "episode": 28,
+      "season": 1,
+      "title": "Wind Breaker S01 E14",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/wind-breaker-lat/Wind%20Breaker%20S01%20E14.mp4"
+    },
+
+    {
+      "episode": 30,
+      "season": 1,
+      "title": "Wind Breaker S01 E15",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/wind-breaker-lat/Wind%20Breaker%20S01%20E15.mp4"
+    },
+
+    {
+      "episode": 32,
+      "season": 1,
+      "title": "Wind Breaker S01 E16",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/wind-breaker-lat/Wind%20Breaker%20S01%20E16.mp4"
+    },
+
+    {
+      "episode": 34,
+      "season": 1,
+      "title": "Wind Breaker S01 E17",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/wind-breaker-lat/Wind%20Breaker%20S01%20E17.mp4"
+    },
+
+    {
+      "episode": 36,
+      "season": 1,
+      "title": "Wind Breaker S01 E18",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/wind-breaker-lat/Wind%20Breaker%20S01%20E18.mp4"
+    },
+
+    {
+      "episode": 38,
+      "season": 1,
+      "title": "Wind Breaker S01 E19",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/wind-breaker-lat/Wind%20Breaker%20S01%20E19.mp4"
+    },
+
+    {
+      "episode": 40,
+      "season": 1,
+      "title": "Wind Breaker S01 E20",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/wind-breaker-lat/Wind%20Breaker%20S01%20E20.mp4"
+    },
+
+    {
+      "episode": 42,
+      "season": 1,
+      "title": "Wind Breaker S01 E21",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/wind-breaker-lat/Wind%20Breaker%20S01%20E21.mp4"
+    },
+    
+    {
+      "episode": 44,
+      "season": 1,
+      "title": "Wind Breaker S01 E22",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/wind-breaker-lat/Wind%20Breaker%20S01%20E22.mp4"
+    },
+ 
+    {
+      "episode": 46,
+      "season": 1,
+      "title": "Wind Breaker S01 E23",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/wind-breaker-lat/Wind%20Breaker%20S01%20E23.mp4"
+    },
+
+    {
+      "episode": 48,
+      "season": 1,
+      "title": "Wind Breaker S01 E24",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/wind-breaker-lat/Wind%20Breaker%20S01%20E24.mp4"
+    },
+
+    {
+      "episode": 50,
+      "season": 1,
+      "title": "Wind Breaker S01 E25",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/wind-breaker-lat/Wind%20Breaker%20S01%20E25.mp4"
+    }
+  ]
+},
+
+
 {
   "title": "Los Vengadores Earth's Mightiest Heroes",
   "original_title": "",
