@@ -3,11 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>STREAM</title>
+    <title>VORTEX</title>
     <meta name="theme-color" content="#0f0f13">
     <meta name="mobile-web-app-capable" content="yes">
     
+    <!-- Configura aquí el icono de la app (por ejemplo: icon.png, icon.ico o una URL) -->
+    <link id="appIcon" rel="icon" href="icon.ico" type="image/x-icon">
     <link rel="shortcut icon" href="icon.ico" type="image/x-icon">
+    <link rel="apple-touch-icon" href="icon.ico">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap" rel="stylesheet">
@@ -54,17 +57,17 @@
             100% { transform: rotate(360deg); }
         }
 
-        /* --- ANIMACIÓN DE INICIO --- */
+        /* --- ANIMACIÓN DE INICIO ESTILO NETFLIX --- */
         #intro-screen {
             position: fixed; inset: 0; background: #000; z-index: 999999;
             display: flex; align-items: center; justify-content: center;
-            animation: fadeOutContainer 0.5s ease 2.2s forwards;
+            animation: fadeOutContainer 0.55s ease 2.15s forwards;
             pointer-events: none;
         }
         .intro-anim-text {
             color: var(--nf-red); font-size: 11vw; font-weight: 900; text-transform: uppercase;
-            text-shadow: 0 0 30px rgba(229,9,20,0.6);
-            animation: zoomInLogo 2.5s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+            text-shadow: 0 0 35px rgba(229,9,20,0.65);
+            animation: zoomInLogo 2.4s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
         }
         @media(min-width: 1024px) { .intro-anim-text { font-size: 5vw; } }
 
@@ -72,7 +75,7 @@
             0% { transform: scale(0.8); opacity: 0; letter-spacing: -3px; }
             20% { opacity: 1; letter-spacing: 6px; }
             75% { opacity: 1; transform: scale(1.08); letter-spacing: 10px; filter: blur(0px); }
-            100% { opacity: 0; transform: scale(2); letter-spacing: 20px; filter: blur(12px); }
+            100% { opacity: 0; transform: scale(2.1); letter-spacing: 22px; filter: blur(14px); }
         }
         @keyframes fadeOutContainer { to { opacity: 0; visibility: hidden; } }
 
@@ -101,9 +104,9 @@
             height: 68px; z-index: 80;
             display: flex; align-items: center; justify-content: space-between;
             padding: 0 4%; transition: background 0.3s, box-shadow 0.3s, padding-left 0.3s ease;
-            background: linear-gradient(180deg, rgba(15,15,19,0.95) 0%, rgba(15,15,19,0) 100%);
+            background: linear-gradient(180deg, rgba(15,15,19,0.92) 0%, rgba(15,15,19,0) 100%);
         }
-        .app-header.scrolled { background: rgba(15, 15, 19, 0.96); backdrop-filter: blur(10px); box-shadow: 0 2px 15px rgba(0,0,0,0.8); }
+        .app-header.scrolled { background: rgba(15, 15, 19, 0.96); backdrop-filter: blur(12px); box-shadow: 0 2px 15px rgba(0,0,0,0.8); }
         
         .header-left { display: flex; align-items: center; gap: 15px; }
         
@@ -118,7 +121,7 @@
 
         .event-header-btn {
             background: var(--nf-red); color: white; font-weight: 700; font-size: 0.78rem;
-            padding: 6px 12px; border-radius: 6px; box-shadow: 0 0 10px rgba(229, 9, 20, 0.5);
+            padding: 6px 12px; border-radius: 4px; box-shadow: 0 0 10px rgba(229, 9, 20, 0.5);
             display: flex; align-items: center; gap: 6px; cursor: pointer; transition: transform 0.2s;
         }
         .event-header-btn:hover { transform: scale(1.05); }
@@ -126,7 +129,7 @@
         /* --- MENÚ LATERAL PC / MENÚ INFERIOR MÓVIL --- */
         .sidebar {
             position: fixed; left: 0; top: 0; bottom: 0; width: var(--sidebar-width);
-            background: rgba(12,12,16,0.85); z-index: 100; border-right: 1px solid rgba(255,255,255,0.06);
+            background: rgba(12,12,16,0.85); z-index: 100; border-right: 1px solid rgba(255,255,255,0.05);
             display: flex; flex-direction: column; justify-content: center; gap: 12px;
             transition: width 0.3s ease, background 0.3s ease; overflow: hidden;
             backdrop-filter: blur(12px);
@@ -149,48 +152,52 @@
             background: var(--nf-red); border-radius: 0 4px 4px 0;
         }
 
-        /* HERO & VIDEO PREVIEW HEADER */
-        .hero-section { width: 100%; height: 70vh; max-height: 780px; position: relative; overflow: hidden; background: #000; }
+        /* HERO DIFUMINADO Y BOTÓN DE PLAY */
+        .hero-section { width: 100%; height: 72vh; max-height: 780px; position: relative; overflow: hidden; background: #000; }
         .hero-img, .hero-video { 
             position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; 
-            mask-image: linear-gradient(to bottom, black 60%, transparent 100%); 
-            -webkit-mask-image: linear-gradient(to bottom, black 60%, transparent 100%); 
-            transition: opacity 0.6s ease;
+            filter: blur(2px) brightness(0.85);
+            transform: scale(1.03);
+            mask-image: linear-gradient(to bottom, black 45%, transparent 100%); 
+            -webkit-mask-image: linear-gradient(to bottom, black 45%, transparent 100%); 
+            transition: opacity 0.6s ease, filter 0.6s ease;
         }
-        .hero-video { opacity: 0; pointer-events: none; z-index: 1; }
+        .hero-video { opacity: 0; pointer-events: none; z-index: 1; filter: blur(0px) brightness(0.9); }
         .hero-video.playing { opacity: 1; }
         .hero-overlay {
             position: absolute; inset: 0; z-index: 2;
-            background: linear-gradient(to top, var(--nf-bg) 2%, rgba(15,15,19,0.5) 45%, rgba(15,15,19,0.15) 100%);
+            background: 
+                radial-gradient(circle at 20% 50%, rgba(15,15,19,0.25) 0%, rgba(15,15,19,0.88) 100%),
+                linear-gradient(to top, var(--nf-bg) 4%, rgba(15,15,19,0.65) 45%, rgba(15,15,19,0.2) 100%);
+            backdrop-filter: blur(3px);
+            -webkit-backdrop-filter: blur(3px);
             display: flex; flex-direction: column; justify-content: flex-end; padding: 4%;
         }
 
         .btn-cr, .btn-info {
-            border: none; border-radius: 6px; padding: 11px 22px; font-weight: 700; font-size: 1rem; 
-            cursor: pointer; width: fit-content; display: flex; align-items: center; gap: 8px; transition: all 0.2s;
+            border: none; border-radius: 4px; padding: 12px 26px; font-weight: 700; font-size: 1.02rem; 
+            cursor: pointer; width: fit-content; display: flex; align-items: center; gap: 10px; transition: all 0.2s;
         }
-        .btn-cr { background: white; color: black; }
-        .btn-cr:hover { background: rgba(255,255,255,0.8); }
-        .btn-info { background: rgba(109, 109, 110, 0.65); color: white; backdrop-filter: blur(4px); }
-        .btn-info:hover { background: rgba(109, 109, 110, 0.4); }
+        .btn-cr { background: white; color: black; box-shadow: 0 4px 15px rgba(0,0,0,0.5); }
+        .btn-cr:hover { background: rgba(255,255,255,0.85); transform: scale(1.03); }
+        .btn-info { background: rgba(109, 109, 110, 0.55); color: white; backdrop-filter: blur(6px); }
+        .btn-info:hover { background: rgba(109, 109, 110, 0.35); }
 
-        /* SHELVES & CARDS (POSTER & LANDSCAPE SOLO CANALES EN INICIO) */
+        /* SHELVES & CARDS (PORTADAS CON MENOS BORDE) */
         .shelf { padding: 16px 0 6px 0; position: relative; z-index: 10; }
         .shelf-title { font-size: 1.15rem; font-weight: 700; color: var(--nf-subtext); padding: 0 4%; margin-bottom: 12px; letter-spacing: 0.3px; }
-        .shelf-scroll { display: flex; overflow-x: auto; gap: 12px; padding: 0 4%; scroll-snap-type: x mandatory; scroll-behavior: smooth; }
+        .shelf-scroll { display: flex; overflow-x: auto; gap: 10px; padding: 8px 4%; scroll-snap-type: x mandatory; scroll-behavior: smooth; }
         .shelf-scroll::-webkit-scrollbar { display: none; }
 
-        .catalog-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(115px, 1fr)); gap: 12px; padding: 4%; align-content: start; margin-top: 60px; }
+        .catalog-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(115px, 1fr)); gap: 10px; padding: 4%; align-content: start; margin-top: 60px; }
         
-        /* Poster estándar (2:3) */
         .media-card {
             flex: 0 0 125px; width: 100%; cursor: pointer; position: relative; scroll-snap-align: start; 
             aspect-ratio: 2 / 3; overflow: hidden;
-            border-radius: 8px; background: var(--nf-bg-card); transition: transform 0.3s ease, box-shadow 0.3s ease;
-            border: 1px solid rgba(255,255,255,0.06);
+            border-radius: 4px; background: var(--nf-bg-card); transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 1px solid rgba(255,255,255,0.03);
         }
 
-        /* Landscape solo para canales en Inicio */
         .media-card.channel-landscape {
             flex: 0 0 215px;
             aspect-ratio: 16 / 9;
@@ -201,39 +208,156 @@
             background: radial-gradient(circle, #252530 0%, #14141a 100%);
         }
 
-        /* Preview de video estilo Netflix en hover (PC) */
-        .card-preview-video {
-            position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
-            opacity: 0; pointer-events: none; transition: opacity 0.35s ease; z-index: 2;
-            background: #000;
+        /* --- CUADRO NEGRO ELEVADO (MINIPANTALLA DE PREVIEW PARA TODOS) --- */
+        #miniPreviewModal {
+            position: fixed;
+            z-index: 9000;
+            width: 310px;
+            max-width: 88vw;
+            background: #08080b;
+            border-radius: 8px;
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            box-shadow: 0 22px 55px rgba(0, 0, 0, 0.96), 0 0 0 1px rgba(0,0,0,0.8);
+            overflow: hidden;
+            opacity: 0;
+            transform: translateY(14px) scale(0.92);
+            pointer-events: none;
+            transition: opacity 0.26s cubic-bezier(0.2, 0.8, 0.2, 1), transform 0.26s cubic-bezier(0.2, 0.8, 0.2, 1);
+            display: flex;
+            flex-direction: column;
         }
-        .media-card.preview-active .card-preview-video {
+        #miniPreviewModal.visible {
             opacity: 1;
+            transform: translateY(0) scale(1);
+            pointer-events: auto;
+        }
+        .mini-screen-box {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            background: #000;
+            overflow: hidden;
+        }
+        .mini-screen-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0.75;
+        }
+        .mini-screen-box video {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            background: #000;
+            opacity: 0;
+            transition: opacity 0.35s ease;
+        }
+        .mini-screen-box video.playing {
+            opacity: 1;
+        }
+        .mini-preview-badge {
+            position: absolute;
+            top: 8px;
+            left: 8px;
+            background: rgba(0, 0, 0, 0.78);
+            color: #fff;
+            font-size: 0.65rem;
+            font-weight: 700;
+            padding: 3px 7px;
+            border-radius: 3px;
+            letter-spacing: 0.5px;
+            z-index: 2;
+            border: 1px solid rgba(255,255,255,0.12);
+        }
+        .mini-preview-close {
+            position: absolute;
+            top: 6px;
+            right: 6px;
+            width: 26px;
+            height: 26px;
+            border-radius: 50%;
+            background: rgba(0,0,0,0.75);
+            color: #fff;
+            border: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.8rem;
+            cursor: pointer;
+            z-index: 3;
+        }
+        .mini-preview-footer {
+            padding: 12px 14px;
+            background: #0c0c10;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+        }
+        .mini-preview-meta {
+            min-width: 0;
+            flex: 1;
+        }
+        .mini-preview-title {
+            font-size: 0.92rem;
+            font-weight: 700;
+            color: #fff;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        .mini-preview-sub {
+            font-size: 0.75rem;
+            color: #999;
+            margin-top: 2px;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        .mini-preview-play-btn {
+            width: 34px;
+            height: 34px;
+            border-radius: 50%;
+            background: #fff;
+            color: #000;
+            border: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.85rem;
+            cursor: pointer;
+            flex-shrink: 0;
+            transition: transform 0.2s;
+        }
+        .mini-preview-play-btn:hover {
+            transform: scale(1.08);
         }
 
         .media-card img { position: relative; z-index: 1; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity 0.4s ease-in; }
         .media-card img.loaded { opacity: 1; }
         .card-info-overlay {
-            position: absolute; inset: 0; z-index: 3; background: linear-gradient(0deg, rgba(15,15,19,0.95) 0%, transparent 45%);
-            display: flex; flex-direction: column; justify-content: flex-end; padding: 10px; opacity: 1; pointer-events: none;
+            position: absolute; inset: 0; z-index: 3; background: linear-gradient(0deg, rgba(15,15,19,0.92) 0%, transparent 42%);
+            display: flex; flex-direction: column; justify-content: flex-end; padding: 8px; opacity: 1; pointer-events: none;
         }
-        .card-title-text { font-size: 0.82rem; font-weight: 600; color: white; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; text-shadow: 0 1px 3px black; }
+        .card-title-text { font-size: 0.8rem; font-weight: 600; color: white; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; text-shadow: 0 1px 3px black; }
 
-        .badge-ep, .live-badge { position: absolute; top: 8px; right: 8px; z-index: 4; color: white; padding: 3px 7px; font-weight: 700; border-radius: 4px; font-size: 0.68rem; pointer-events: none; }
-        .badge-ep { background: rgba(0,0,0,0.75); border: 1px solid rgba(255,255,255,0.2); }
+        .badge-ep, .live-badge { position: absolute; top: 6px; right: 6px; z-index: 4; color: white; padding: 2px 6px; font-weight: 700; border-radius: 3px; font-size: 0.65rem; pointer-events: none; }
+        .badge-ep { background: rgba(0,0,0,0.75); }
         .live-badge { background: var(--nf-red); box-shadow: 0 2px 6px rgba(229,9,20,0.6); }
-        .card-prog-bg { position: absolute; bottom: 0; left: 0; right: 0; height: 4px; z-index: 4; background: rgba(255,255,255,0.2); pointer-events: none; }
+        .card-prog-bg { position: absolute; bottom: 0; left: 0; right: 0; height: 3px; z-index: 4; background: rgba(255,255,255,0.2); pointer-events: none; }
         .card-prog-fill { height: 100%; background: var(--nf-red); }
 
-        /* --- GUÍA DE CANALES (LISTA XML / EPG) --- */
+        /* --- GUÍA DE CANALES --- */
         .channel-guide-list {
             display: flex; flex-direction: column; gap: 10px;
             padding: 15px 4% 40px 4%; max-width: 1100px; margin: 0 auto;
         }
         .guide-row {
             display: flex; align-items: center; gap: 15px;
-            background: var(--nf-bg-card); border: 1px solid rgba(255,255,255,0.07);
-            padding: 12px 16px; border-radius: 10px; cursor: pointer;
+            background: var(--nf-bg-card); border: 1px solid rgba(255,255,255,0.05);
+            padding: 12px 16px; border-radius: 6px; cursor: pointer;
             transition: background 0.2s, transform 0.2s, border-color 0.2s;
         }
         .guide-row:hover {
@@ -243,15 +367,15 @@
             font-size: 0.9rem; font-weight: 700; color: #777; min-width: 32px; text-align: center;
         }
         .guide-logo-box {
-            width: 75px; height: 46px; background: #101015; border-radius: 6px;
+            width: 75px; height: 46px; background: #101015; border-radius: 4px;
             display: flex; align-items: center; justify-content: center; padding: 6px;
-            border: 1px solid rgba(255,255,255,0.05); flex-shrink: 0;
+            flex-shrink: 0;
         }
         .guide-logo-box img { max-width: 100%; max-height: 100%; object-fit: contain; }
         .guide-info { flex: 1; min-width: 0; }
         .guide-ch-name { font-size: 1rem; font-weight: 700; color: white; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin-bottom: 4px; }
         .guide-epg-now { font-size: 0.8rem; color: #aaa; display: flex; align-items: center; gap: 8px; }
-        .guide-epg-tag { background: rgba(229,9,20,0.18); color: #ff4d57; padding: 2px 6px; border-radius: 4px; font-weight: 700; font-size: 0.68rem; }
+        .guide-epg-tag { background: rgba(229,9,20,0.18); color: #ff4d57; padding: 2px 6px; border-radius: 3px; font-weight: 700; font-size: 0.68rem; }
         .guide-play-btn {
             width: 38px; height: 38px; border-radius: 50%; background: rgba(255,255,255,0.08);
             display: flex; align-items: center; justify-content: center; color: white; flex-shrink: 0;
@@ -260,7 +384,7 @@
         .guide-row:hover .guide-play-btn { background: var(--nf-red); }
 
         .search-area { padding: 85px 4% 10px; }
-        #searchInput { width: 100%; background: #1f1f28; border: 1px solid #333; border-radius: 8px; color: white; padding: 14px 18px; font-size: 1rem; outline: none; transition: all 0.25s; }
+        #searchInput { width: 100%; background: #1f1f28; border: 1px solid #333; border-radius: 6px; color: white; padding: 14px 18px; font-size: 1rem; outline: none; transition: all 0.25s; }
         #searchInput:focus { background: #282834; border-color: var(--nf-red); }
 
         /* VISTA DETALLE STYLES */
@@ -272,11 +396,11 @@
 
         .episode-row { display: flex; gap: 15px; padding: 14px 0; border-bottom: 1px solid #262630; align-items: center; cursor: pointer; transition: background 0.2s; }
         .episode-row:hover { background: rgba(255,255,255,0.04); }
-        .ep-thumb { width: 130px; height: 73px; object-fit: cover; background: #111; position: relative; border-radius: 6px; overflow: hidden; flex-shrink: 0; }
+        .ep-thumb { width: 130px; height: 73px; object-fit: cover; background: #111; position: relative; border-radius: 4px; overflow: hidden; flex-shrink: 0; }
         .ep-prog-bar { position: absolute; bottom: 0; left: 0; right: 0; height: 4px; background: rgba(0,0,0,0.5); }
         .ep-prog-val { height: 100%; background: var(--nf-red); width: 0%; }
 
-        /* REPRODUCTOR */
+        /* REPRODUCTOR INTEGRADO */
         #videoOverlay { position: fixed; inset: 0; background: black; z-index: 9999; display: none; flex-direction: column; justify-content: center; }
         video#player { width: 100%; height: 100%; background: black; object-fit: contain; opacity: 0; transition: opacity 0.5s; }
         video#player.ready { opacity: 1; }
@@ -293,7 +417,7 @@
         .center-action-btn:active { transform: scale(0.85); }
         .center-action-btn:hover { opacity: 1; }
         .center-play { font-size: 3.8rem; }
-        .skip-next-btn { position: absolute; bottom: 90px; right: 30px; background: rgba(0, 0, 0, 0.75); color: white; border: 1px solid rgba(255,255,255,0.2); padding: 10px 20px; border-radius: 6px; font-weight: 700; cursor: pointer; font-size: 0.95rem; display: none; align-items: center; gap: 8px; z-index: 10002; transition: background 0.2s, color 0.2s; }
+        .skip-next-btn { position: absolute; bottom: 90px; right: 30px; background: rgba(0, 0, 0, 0.75); color: white; border: 1px solid rgba(255,255,255,0.2); padding: 10px 20px; border-radius: 4px; font-weight: 700; cursor: pointer; font-size: 0.95rem; display: none; align-items: center; gap: 8px; z-index: 10002; transition: background 0.2s, color 0.2s; }
         .skip-next-btn:hover { background: white; color: black; }
 
         /* MENSAJE DE ERROR DEL SERVIDOR EN REPRODUCTOR */
@@ -307,7 +431,7 @@
         .err-desc { font-size: 0.95rem; color: #aaa; max-width: 400px; margin-bottom: 24px; line-height: 1.4; }
 
         #filterBtn { position: fixed; bottom: 85px; right: 20px; width: 48px; height: 48px; background: white; border-radius: 50%; display: none; align-items: center; justify-content: center; color: black; font-size: 1.15rem; box-shadow: 0 4px 15px rgba(0,0,0,0.6); z-index: 1000; cursor: pointer; }
-        #filterMenu { position: fixed; bottom: 142px; right: 20px; background: rgba(22,22,28,0.98); border: 1px solid #333; border-radius: 8px; width: 220px; max-height: 350px; overflow-y: auto; display: none; flex-direction: column; box-shadow: 0 5px 25px rgba(0,0,0,0.9); z-index: 1001; padding: 5px; backdrop-filter: blur(10px); }
+        #filterMenu { position: fixed; bottom: 142px; right: 20px; background: rgba(22,22,28,0.98); border: 1px solid #333; border-radius: 6px; width: 220px; max-height: 350px; overflow-y: auto; display: none; flex-direction: column; box-shadow: 0 5px 25px rgba(0,0,0,0.9); z-index: 1001; padding: 5px; backdrop-filter: blur(10px); }
 
         /* ----- MEDIA QUERIES PARA PC / DESKTOP ----- */
         @media(min-width: 600px) { 
@@ -324,11 +448,11 @@
             .media-card { flex: 0 0 190px; } 
             .media-card.channel-landscape { flex: 0 0 300px; }
             .catalog-grid { grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); max-width: 1600px; margin: 60px auto 0 auto; }
-            .media-card:hover { transform: scale(1.06) translateY(-4px); box-shadow: 0 12px 28px rgba(0,0,0,0.85); z-index: 20; border-color: rgba(255,255,255,0.28); }
+            .media-card:hover { transform: scale(1.04); z-index: 20; }
             
             .search-area { padding-top: 95px; max-width: 800px; margin: 0 auto; }
             
-            #filterBtn { top: 82px; right: 4%; bottom: auto; border-radius: 6px; width: auto; height: 40px; padding: 0 16px; font-size: 0.95rem; gap: 8px; }
+            #filterBtn { top: 82px; right: 4%; bottom: auto; border-radius: 4px; width: auto; height: 40px; padding: 0 16px; font-size: 0.95rem; gap: 8px; }
             #filterBtn::after { content: 'Filtros'; font-family: 'Inter', sans-serif; font-weight: 700; }
             #filterMenu { top: 130px; right: 4%; bottom: auto; }
             
@@ -348,7 +472,7 @@
             .detail-content h1 { font-size: 3.2rem !important; }
             .detail-actions { flex-direction: row; }
             .detail-actions button { width: auto; padding: 12px 32px; }
-            .episode-row { padding: 15px 20px; border-radius: 8px; }
+            .episode-row { padding: 15px 20px; border-radius: 6px; }
             #home-content, #view-catalog, #view-search { max-width: 1600px; margin: 0 auto; }
         }
 
@@ -368,8 +492,8 @@
                 background: rgba(15, 15, 20, 0.96);
                 backdrop-filter: blur(15px);
                 border-right: none;
-                border-top: 1px solid rgba(255, 255, 255, 0.1);
-                padding: 0 4px;
+                border-top: 1px solid rgba(255, 255, 255, 0.08);
+                padding: 0 2px;
                 box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.8);
             }
             .sidebar:hover {
@@ -379,19 +503,19 @@
             .sidebar-item {
                 flex-direction: column;
                 justify-content: center;
-                padding: 6px 4px;
+                padding: 6px 2px;
                 gap: 4px;
                 flex: 1;
                 height: 100%;
             }
             .sidebar-item i {
-                font-size: 1.2rem;
+                font-size: 1.15rem;
                 min-width: auto;
             }
             .sidebar-item span {
                 opacity: 1 !important;
                 margin-left: 0;
-                font-size: 0.68rem;
+                font-size: 0.64rem;
                 font-weight: 600;
             }
             .sidebar-item.active::before {
@@ -408,7 +532,24 @@
 <body>
 
     <div id="intro-screen">
-        <div class="intro-anim-text"></div>
+        <div class="intro-anim-text">VORTEX</div>
+    </div>
+
+    <!-- MINIPANTALLA DE PREVIEW FLOTANTE (CUADRO NEGRO ELEVADO) -->
+    <div id="miniPreviewModal">
+        <div class="mini-screen-box">
+            <span class="mini-preview-badge">VISTA PREVIA</span>
+            <button class="mini-preview-close" onclick="closeMiniPreview(event)" title="Cerrar vista previa"><i class="fas fa-times"></i></button>
+            <img id="miniPreviewImg" src="" alt="">
+            <video id="miniPreviewVideo" muted playsinline></video>
+        </div>
+        <div class="mini-preview-footer">
+            <div class="mini-preview-meta">
+                <div class="mini-preview-title" id="miniPreviewTitle">Título</div>
+                <div class="mini-preview-sub" id="miniPreviewSub">Vista previa disponible</div>
+            </div>
+            <button class="mini-preview-play-btn" id="miniPreviewPlayBtn" title="Ver ahora"><i class="fas fa-play"></i></button>
+        </div>
     </div>
 
     <nav class="sidebar" id="sidebar">
@@ -434,7 +575,7 @@
 
     <div class="app-header" id="mainHeader">
         <div class="header-left">
-            <div class="logo-text" onclick="navTo('home')"><i class="fas fa-play-circle"></i> </div>
+            <div class="logo-text" onclick="navTo('home')"><i class="fas fa-play-circle"></i> VORTEX</div>
         </div>
 
         <div class="header-actions">
@@ -451,7 +592,7 @@
         </div>
         <div id="view-catalog" class="view-container">
             <div style="display:flex; justify-content:space-between; align-items:center; margin-top:80px; padding: 0 4%; max-width: 1100px; margin-left: auto; margin-right: auto;">
-                <h2 class="shelf-title" id="catalogTitle" style="padding:0; margin:0;"></h2>
+                <h2 class="shelf-title" id="catalogTitle" style="padding:0; margin:0;">CATÁLOGO</h2>
                 <span id="catalogSubtitle" style="font-size:0.85rem; color:#888;"></span>
             </div>
             <div id="grid-container" class="catalog-grid" style="margin-top:15px;"></div>
@@ -470,7 +611,7 @@
     <div id="videoOverlay">
         <div id="fakeLoader" style="position:absolute; inset:0; background:black; display:flex; flex-direction:column; align-items:center; justify-content:center; z-index:2; gap:15px;">
             <div class="app-spinner"></div>
-            <span style="color:#aaa; font-size:0.9rem; font-weight:500;">Conectando con el servidor...</span>
+            <span style="color:#aaa; font-size:0.9rem; font-weight:500;">Comprobando...</span>
         </div>
         <div id="bufferLoader" style="position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); display:none; z-index:1;">
             <div class="app-spinner"></div>
@@ -478,7 +619,7 @@
         <div id="serverErrorBox">
             <i class="fas fa-exclamation-triangle err-icon"></i>
             <div class="err-title">Error: Servidor caído o temporalmente no responde</div>
-            <div class="err-desc">No se ha podido establecer conexión con la transmisión después de 30 segundos. Inténtalo de nuevo más tarde.</div>
+            <div class="err-desc">No se ha podido cargar el stream dentro del límite de 30 segundos. Inténtalo de nuevo más tarde.</div>
             <div style="display:flex; gap:12px;">
                 <button class="btn-cr" onclick="retryStream()"><i class="fas fa-redo"></i> Reintentar</button>
                 <button class="btn-info" onclick="closePlayerManually()">Volver</button>
@@ -514,7 +655,7 @@
     </div>
 
     <div id="resumeModal" style="position:fixed; inset:0; background:rgba(0,0,0,0.85); z-index:10000; display:none; align-items:center; justify-content:center; backdrop-filter:blur(6px);">
-        <div style="background:#1a1a22; border:1px solid #333; padding:28px; border-radius: 10px; width:85%; max-width:350px; text-align:center;">
+        <div style="background:#1a1a22; border:1px solid #333; padding:28px; border-radius: 6px; width:85%; max-width:350px; text-align:center;">
             <h3 style="color:white; margin-bottom:12px; font-size:1.25rem;">¿Continuar viendo?</h3>
             <p style="color:#aaa; font-size:0.95rem; margin-bottom:22px;">Lo dejaste en <span id="resumeTimeStr" style="color:white; font-weight:700;"></span></p>
             <button onclick="confirmResume(true)" class="btn-cr" style="width:100%; justify-content:center; margin-bottom:10px; background:var(--nf-red); color:white;">Continuar</button>
@@ -526,7 +667,7 @@
         setTimeout(() => { 
             const intro = document.getElementById('intro-screen');
             if (intro) intro.remove(); 
-        }, 3000);
+        }, 2800);
 
         const URLS = {
             json: "https://raw.githubusercontent.com/boxplusteam/boxplusteam.github.io/refs/heads/main/data.json",
@@ -535,11 +676,19 @@
             fallbackImg: "https://via.placeholder.com/300x450/1a1a22/555555?text=SIN+IMAGEN"
         };
 
+        const APP_CONFIG = {
+            icon: "icon.ico"
+        };
+
         let DATA = { all: [], series: [], movies: [], channels: [], action: [], romance: [], suspense: [], premiere: [], anime: [], superheroes: [], kids: [], horror: [], eventChannel: null };
-        let STATE = { list: [], page: 0, isLoading: false, isChannelList: false, favs: JSON.parse(localStorage.getItem('favs') || '[]'), hist: JSON.parse(localStorage.getItem('hist') || '{}') };
+        let STATE = { 
+            list: [], page: 0, isLoading: false, isChannelList: false, 
+            favs: JSON.parse(localStorage.getItem('favs') || '[]'), 
+            hist: JSON.parse(localStorage.getItem('hist') || '{}')
+        };
         let PLAYER = { active: false, item: null, epIdx: -1, interval: null, tempResume: null, fakeLoading: false, controlsTimeout: null, url: null, startTime: 0, loadTimeout: null };
         let HERO_PREVIEW = { hls: null, loopInterval: null, rotateTimer: null };
-        let CARD_PREVIEW = { hls: null, hoverTimer: null, loopInterval: null, activeCard: null };
+        let MINI_PREVIEW = { hls: null, hoverTimer: null, loopInterval: null, activeItem: null, activeCard: null };
 
         const hlsConfig = { enableWorker: true, lowLatencyMode: true, backBufferLength: 60 };
         const els = {
@@ -554,18 +703,122 @@
             headerEvent: document.getElementById('headerEventArea'),
             controls: document.getElementById('videoControls'),
             header: document.getElementById('mainHeader'),
-            buffer: document.getElementById('bufferLoader')
+            buffer: document.getElementById('bufferLoader'),
+            miniModal: document.getElementById('miniPreviewModal'),
+            miniVideo: document.getElementById('miniPreviewVideo'),
+            miniImg: document.getElementById('miniPreviewImg'),
+            miniTitle: document.getElementById('miniPreviewTitle'),
+            miniSub: document.getElementById('miniPreviewSub'),
+            miniPlayBtn: document.getElementById('miniPreviewPlayBtn')
         };
+
+        function applyAppIcon(iconHref) {
+            const val = (iconHref || APP_CONFIG.icon).trim();
+            document.querySelectorAll('link[rel="icon"], link[rel="shortcut icon"], link[rel="apple-touch-icon"]').forEach(el => {
+                el.href = val;
+            });
+        }
+
+        function formatExactMinutes(rawDuration) {
+            if (rawDuration === undefined || rawDuration === null || rawDuration === '') return null;
+
+            if (typeof rawDuration === 'number' && isFinite(rawDuration) && rawDuration > 0) {
+                const mins = rawDuration >= 180 ? Math.floor(rawDuration / 60) : Math.floor(rawDuration);
+                return `${Math.max(1, mins)} min`;
+            }
+
+            const str = String(rawDuration).trim();
+            if (!str) return null;
+
+            if (str.includes(':')) {
+                const parts = str.split(':').map(n => parseFloat(n));
+                if (parts.some(isNaN)) return null;
+                if (parts.length === 3) {
+                    const totalMins = Math.floor(parts[0] * 60 + parts[1] + (parts[2] / 60));
+                    return `${totalMins} min`;
+                }
+                if (parts.length === 2) {
+                    const totalMins = Math.floor(parts[0] + (parts[1] / 60));
+                    return `${totalMins} min`;
+                }
+            }
+
+            const colonMatch = str.match(/(\d+):(\d{1,2})(?::(\d{1,2}))?/);
+            if (colonMatch) {
+                if (colonMatch[3] !== undefined) {
+                    const h = parseInt(colonMatch[1], 10);
+                    const m = parseInt(colonMatch[2], 10);
+                    const s = parseInt(colonMatch[3], 10);
+                    return `${Math.floor(h * 60 + m + s / 60)} min`;
+                } else {
+                    const m = parseInt(colonMatch[1], 10);
+                    const s = parseInt(colonMatch[2], 10);
+                    return `${Math.floor(m + s / 60)} min`;
+                }
+            }
+
+            const numMatch = str.match(/(\d+(?:[.,]\d+)?)/);
+            if (numMatch) {
+                const val = parseFloat(numMatch[1].replace(',', '.'));
+                if (!isNaN(val) && val > 0) {
+                    return `${Math.floor(val)} min`;
+                }
+            }
+
+            return null;
+        }
+
+        function getEpisodeDurationLabel(ep) {
+            if (!ep || typeof ep !== 'object') return null;
+            const candidates = [ep.duration, ep.dur, ep.length, ep.time, ep.minutes, ep.runtime];
+            for (const c of candidates) {
+                const formatted = formatExactMinutes(c);
+                if (formatted) return formatted;
+            }
+            return null;
+        }
+
+        function scanEpisodeMetadataDuration(videoUrl, badgeEl) {
+            if (!videoUrl || !badgeEl) return;
+            const probe = document.createElement('video');
+            probe.preload = 'metadata';
+            probe.muted = true;
+            probe.playsInline = true;
+
+            const cleanup = () => {
+                probe.removeAttribute('src');
+                probe.load();
+            };
+
+            const timer = setTimeout(cleanup, 12000);
+
+            probe.onloadedmetadata = () => {
+                clearTimeout(timer);
+                if (probe.duration && isFinite(probe.duration) && probe.duration > 0) {
+                    const mins = Math.floor(probe.duration / 60);
+                    badgeEl.innerText = `${mins} min`;
+                }
+                cleanup();
+            };
+
+            probe.onerror = () => {
+                clearTimeout(timer);
+                cleanup();
+            };
+
+            probe.src = videoUrl;
+        }
 
         document.querySelectorAll('.view-container').forEach(view => {
             view.addEventListener('scroll', (e) => {
-                clearCardPreview();
+                closeMiniPreview();
                 if (e.target.scrollTop > 40) els.header.classList.add('scrolled');
                 else els.header.classList.remove('scrolled');
             });
         });
 
         async function init() {
+            applyAppIcon(APP_CONFIG.icon);
             try {
                 const [dRes, spainRes, plutoRes] = await Promise.allSettled([
                     fetch(URLS.json + "?t=" + Date.now()).then(r => r.json()),
@@ -630,6 +883,7 @@
 
         window.onpopstate = (event) => {
             if (PLAYER.active) { closePlayer(); return; }
+            closeMiniPreview();
             const state = event.state;
             if (state) {
                 if (state.view === 'detail' && state.title) {
@@ -647,78 +901,128 @@
             if (hv) { hv.pause(); hv.removeAttribute('src'); hv.load(); hv.classList.remove('playing'); }
         }
 
-        function clearCardPreview() {
-            if (CARD_PREVIEW.hoverTimer) { clearTimeout(CARD_PREVIEW.hoverTimer); CARD_PREVIEW.hoverTimer = null; }
-            if (CARD_PREVIEW.loopInterval) { clearInterval(CARD_PREVIEW.loopInterval); CARD_PREVIEW.loopInterval = null; }
-            if (CARD_PREVIEW.hls) { CARD_PREVIEW.hls.destroy(); CARD_PREVIEW.hls = null; }
-            if (CARD_PREVIEW.activeCard) {
-                CARD_PREVIEW.activeCard.classList.remove('preview-active');
-                const vid = CARD_PREVIEW.activeCard.querySelector('video.card-preview-video');
-                if (vid) { vid.pause(); vid.removeAttribute('src'); vid.load(); }
-                CARD_PREVIEW.activeCard = null;
-            }
-        }
-
         function getLoopStartTime(vid) {
             if (vid.duration && isFinite(vid.duration) && vid.duration > 315) return 300;
             if (vid.duration && isFinite(vid.duration) && vid.duration > 20) return Math.min(300, Math.max(0, vid.duration - 16));
-            return 300;
+            return 0;
         }
 
-        function triggerCardPreview(cardEl, item) {
-            if (window.innerWidth < 1024 || PLAYER.active || item.isChannel) return;
-            clearCardPreview();
+        /* --- CONTROL DE MINIPANTALLA FLOTANTE (CUADRO NEGRO ELEVADO) --- */
+        function closeMiniPreview(e) {
+            if (e) e.stopPropagation();
+            if (MINI_PREVIEW.hoverTimer) { clearTimeout(MINI_PREVIEW.hoverTimer); MINI_PREVIEW.hoverTimer = null; }
+            if (MINI_PREVIEW.loopInterval) { clearInterval(MINI_PREVIEW.loopInterval); MINI_PREVIEW.loopInterval = null; }
+            if (MINI_PREVIEW.hls) { MINI_PREVIEW.hls.destroy(); MINI_PREVIEW.hls = null; }
+            els.miniVideo.pause();
+            els.miniVideo.removeAttribute('src');
+            els.miniVideo.load();
+            els.miniVideo.classList.remove('playing');
+            els.miniModal.classList.remove('visible');
+            MINI_PREVIEW.activeItem = null;
+            MINI_PREVIEW.activeCard = null;
+        }
+
+        function positionMiniModal(cardEl) {
+            const rect = cardEl.getBoundingClientRect();
+            const modalW = Math.min(310, window.innerWidth * 0.88);
+            const modalH = (modalW * 9 / 16) + 62;
+
+            let left = rect.left + (rect.width / 2) - (modalW / 2);
+            let top = rect.top - modalH - 12;
+
+            if (top < 74) {
+                top = Math.min(window.innerHeight - modalH - 80, rect.bottom + 12);
+            }
+            if (top < 74) top = 78;
+
+            left = Math.max(14, Math.min(window.innerWidth - modalW - 14, left));
+
+            els.miniModal.style.width = modalW + 'px';
+            els.miniModal.style.left = left + 'px';
+            els.miniModal.style.top = top + 'px';
+        }
+
+        function openMiniPreview(cardEl, item) {
+            if (PLAYER.active) return;
             const streamUrl = item.episodes?.[0]?.video_url || item.video_url;
             if (!streamUrl) return;
 
-            CARD_PREVIEW.hoverTimer = setTimeout(() => {
-                if (PLAYER.active) return;
-                let vid = cardEl.querySelector('video.card-preview-video');
-                if (!vid) {
-                    vid = document.createElement('video');
-                    vid.className = 'card-preview-video';
-                    vid.muted = true;
-                    vid.playsInline = true;
-                    cardEl.appendChild(vid);
-                }
-                CARD_PREVIEW.activeCard = cardEl;
+            closeMiniPreview();
+            MINI_PREVIEW.activeItem = item;
+            MINI_PREVIEW.activeCard = cardEl;
 
-                const startLoop15s = () => {
-                    if (CARD_PREVIEW.activeCard !== cardEl || PLAYER.active) return;
-                    const startAt = getLoopStartTime(vid);
-                    try { vid.currentTime = startAt; } catch(e) {}
-                    vid.play().then(() => {
-                        if (CARD_PREVIEW.activeCard === cardEl) {
-                            cardEl.classList.add('preview-active');
-                            if (CARD_PREVIEW.loopInterval) clearInterval(CARD_PREVIEW.loopInterval);
-                            CARD_PREVIEW.loopInterval = setInterval(() => {
-                                if (CARD_PREVIEW.activeCard !== cardEl || PLAYER.active) {
-                                    clearInterval(CARD_PREVIEW.loopInterval);
+            els.miniImg.src = item.coverImage || item.logo || URLS.fallbackImg;
+            els.miniTitle.innerText = item.title;
+            els.miniSub.innerText = item.isChannel ? (item.group || 'Canal en Vivo') : (item.genre?.join(' • ') || (item.episodes ? `${item.episodes.length} Episodios` : 'Película'));
+
+            const goPlay = (e) => {
+                if (e) e.stopPropagation();
+                const targetItem = MINI_PREVIEW.activeItem;
+                closeMiniPreview();
+                if (targetItem) {
+                    if (targetItem.isChannel) launchPlayer(targetItem.video_url, targetItem.title, false, targetItem);
+                    else openDetail(targetItem);
+                }
+            };
+
+            els.miniPlayBtn.onclick = goPlay;
+            els.miniModal.onclick = goPlay;
+
+            positionMiniModal(cardEl);
+            els.miniModal.classList.add('visible');
+
+            const startPreviewPlayback = () => {
+                if (MINI_PREVIEW.activeItem !== item || PLAYER.active) return;
+                if (!item.isChannel) {
+                    const startAt = getLoopStartTime(els.miniVideo);
+                    try { els.miniVideo.currentTime = startAt; } catch(e) {}
+                }
+                els.miniVideo.play().then(() => {
+                    if (MINI_PREVIEW.activeItem === item) {
+                        els.miniVideo.classList.add('playing');
+                        if (!item.isChannel) {
+                            MINI_PREVIEW.loopInterval = setInterval(() => {
+                                if (MINI_PREVIEW.activeItem !== item || PLAYER.active) {
+                                    clearInterval(MINI_PREVIEW.loopInterval);
                                     return;
                                 }
-                                try { vid.currentTime = getLoopStartTime(vid); } catch(e) {}
+                                try { els.miniVideo.currentTime = getLoopStartTime(els.miniVideo); } catch(e) {}
                             }, 15000);
                         }
-                    }).catch(() => {});
-                };
+                    }
+                }).catch(() => {});
+            };
 
-                if (Hls.isSupported() && (streamUrl.includes('.m3u8') || streamUrl.includes('.ts'))) {
-                    const hls = new Hls({ enableWorker: true, startPosition: 300, maxBufferLength: 20 });
-                    CARD_PREVIEW.hls = hls;
-                    hls.loadSource(streamUrl);
-                    hls.attachMedia(vid);
-                    hls.on(Hls.Events.MANIFEST_PARSED, startLoop15s);
-                    hls.on(Hls.Events.ERROR, (e, data) => { if (data.fatal) clearCardPreview(); });
-                } else {
-                    vid.src = streamUrl;
-                    vid.onloadedmetadata = startLoop15s;
-                    vid.onerror = () => clearCardPreview();
-                }
-            }, 350);
+            if (Hls.isSupported() && (streamUrl.includes('.m3u8') || streamUrl.includes('.ts'))) {
+                const hls = new Hls({ enableWorker: true, startPosition: item.isChannel ? -1 : 300, maxBufferLength: 15 });
+                MINI_PREVIEW.hls = hls;
+                hls.loadSource(streamUrl);
+                hls.attachMedia(els.miniVideo);
+                hls.on(Hls.Events.MANIFEST_PARSED, startPreviewPlayback);
+                hls.on(Hls.Events.ERROR, (e, data) => { if (data.fatal) els.miniVideo.classList.remove('playing'); });
+            } else {
+                els.miniVideo.src = streamUrl;
+                els.miniVideo.onloadedmetadata = startPreviewPlayback;
+                els.miniVideo.onerror = () => els.miniVideo.classList.remove('playing');
+            }
         }
 
+        function triggerCardPreview(cardEl, item) {
+            if (PLAYER.active) return;
+            if (MINI_PREVIEW.hoverTimer) clearTimeout(MINI_PREVIEW.hoverTimer);
+            MINI_PREVIEW.hoverTimer = setTimeout(() => {
+                openMiniPreview(cardEl, item);
+            }, 320);
+        }
+
+        document.addEventListener('click', (e) => {
+            if (els.miniModal.classList.contains('visible') && !els.miniModal.contains(e.target) && !e.target.closest('.media-card')) {
+                closeMiniPreview();
+            }
+        });
+
         function navTo(tab, fromHistory = false) {
-            clearCardPreview();
+            closeMiniPreview();
             if (!fromHistory) history.pushState({ view: tab }, "", `#${tab}`);
             if (tab !== 'home') stopHeroPreview();
 
@@ -743,7 +1047,7 @@
             else if (tab === 'search') { 
                 document.getElementById('view-search').classList.add('active'); 
                 document.getElementById('searchInput').focus(); 
-            } 
+            }
             else {
                 const v = document.getElementById('view-catalog'); v.classList.add('active'); v.scrollTop = 0;
                 STATE.page = 0; STATE.isLoading = false; 
@@ -775,7 +1079,7 @@
         }
 
         function startHeroPreview(item) {
-            if (window.innerWidth < 1024 || PLAYER.active) return;
+            if (PLAYER.active) return;
             const streamUrl = item.episodes?.[0]?.video_url || item.video_url;
             if (!streamUrl) return;
 
@@ -825,10 +1129,10 @@
                 <img class="hero-img" src="${img}" onerror="this.src='${URLS.fallbackImg}'">
                 <video id="heroVideo" class="hero-video" muted playsinline></video>
                 <div class="hero-overlay">
-                    <h1 style="font-size:2.8rem; font-weight:900; line-height:1.05; margin-bottom:10px; text-shadow:0 2px 8px black;">${item.title}</h1>
-                    <p style="color:#ddd; margin-bottom:20px; font-size:1rem; font-weight:500; text-shadow: 1px 1px 3px black;">${item.genre?.join(' • ') || 'Destacado'}</p>
+                    <h1 style="font-size:2.8rem; font-weight:900; line-height:1.05; margin-bottom:10px; text-shadow:0 2px 12px rgba(0,0,0,0.9);">${item.title}</h1>
+                    <p style="color:#ddd; margin-bottom:22px; font-size:1rem; font-weight:500; text-shadow: 1px 1px 4px black;">${item.genre?.join(' • ') || 'Destacado'}</p>
                     <div style="display:flex; gap:12px;">
-                        <button class="btn-cr" onclick='openDetail(DATA.all.find(x=>x.title===${JSON.stringify(item.title)}))'><i class="fas fa-play"></i> Reproducir</button>
+                        <button class="btn-cr" onclick='playMain(${JSON.stringify(item.title)})'><i class="fas fa-play"></i> Reproducir</button>
                         <button class="btn-info" onclick='openDetail(DATA.all.find(x=>x.title===${JSON.stringify(item.title)}))'><i class="fas fa-info-circle"></i> Más info</button>
                     </div>
                 </div>
@@ -854,10 +1158,8 @@
             c.innerHTML = '';
             if (DATA.eventChannel) els.headerEvent.innerHTML = `<div class="event-header-btn" onclick="launchPlayer('${DATA.eventChannel.video_url}', '${DATA.eventChannel.title}', false, DATA.eventChannel)"><i class="fas fa-broadcast-tower"></i> EVENTO EN VIVO</div>`;
             
-            // Solo los canales en landscape en Inicio
             addShelf('Canales en Vivo', DATA.channels, c, true);
 
-            // Todo lo demás en póster (2:3)
             const watching = DATA.all.filter(x => { if (x.isChannel) return false; const h = STATE.hist[x.title]; return h && ((h.time > 0) || (h.last !== undefined)); });
             watching.sort((a, b) => (STATE.hist[b.title]?.updated || 0) - (STATE.hist[a.title]?.updated || 0));
             if (watching.length) addShelf('Continuar viendo', watching, c, false);
@@ -876,7 +1178,7 @@
             d.innerHTML = `<div class="shelf-title">${t}</div><div class="shelf-scroll"></div>`;
             const s = d.querySelector('.shelf-scroll');
             list.forEach(i => s.appendChild(createCard(i, false, isChannelLandscape)));
-            s.addEventListener('wheel', (e) => { clearCardPreview(); if (window.innerWidth >= 1024) { e.preventDefault(); s.scrollLeft += (e.deltaY > 0 ? 180 : -180); } });
+            s.addEventListener('wheel', (e) => { closeMiniPreview(); if (window.innerWidth >= 1024) { e.preventDefault(); s.scrollLeft += (e.deltaY > 0 ? 180 : -180); } });
             p.appendChild(d);
         }
 
@@ -895,18 +1197,35 @@
             d.innerHTML = `<img src="${imgUrl}" loading="lazy" onload="this.classList.add('loaded')" onerror="this.src='${URLS.fallbackImg}'; this.classList.add('loaded');"><div class="card-info-overlay"><div class="card-title-text">${item.title}</div></div>${item.episodes ? `<div class="badge-ep">${item.episodes.length} EP</div>` : ''}${item.isChannel ? `<div class="live-badge">EN VIVO</div>` : ''}${pct > 0 && pct < 95 ? `<div class="card-prog-bg"><div class="card-prog-fill" style="width:${pct}%"></div></div>` : ''}${pct > 95 ? `<div class="card-prog-bg"><div class="card-prog-fill" style="width:100%; background:#e50914;"></div></div>` : ''}`;
             
             d.addEventListener('mouseenter', () => triggerCardPreview(d, item));
-            d.addEventListener('mouseleave', () => {
-                if (CARD_PREVIEW.hoverTimer) { clearTimeout(CARD_PREVIEW.hoverTimer); CARD_PREVIEW.hoverTimer = null; }
-                if (CARD_PREVIEW.activeCard === d) clearCardPreview();
+            d.addEventListener('mouseleave', (e) => {
+                if (MINI_PREVIEW.hoverTimer) { clearTimeout(MINI_PREVIEW.hoverTimer); MINI_PREVIEW.hoverTimer = null; }
+                const toEl = e.relatedTarget;
+                if (toEl && (toEl === els.miniModal || els.miniModal.contains(toEl))) return;
+                if (MINI_PREVIEW.activeCard === d) closeMiniPreview();
             });
 
+            let touchTimer = null;
+            d.addEventListener('touchstart', () => {
+                touchTimer = setTimeout(() => {
+                    openMiniPreview(d, item);
+                }, 420);
+            }, { passive: true });
+            d.addEventListener('touchend', () => { if (touchTimer) clearTimeout(touchTimer); });
+            d.addEventListener('touchmove', () => { if (touchTimer) clearTimeout(touchTimer); });
+
             d.onclick = () => {
-                clearCardPreview();
+                closeMiniPreview();
                 if (item.isChannel) launchPlayer(item.video_url, item.title, false, item);
                 else openDetail(item);
             };
             return d;
         }
+
+        els.miniModal.addEventListener('mouseleave', (e) => {
+            const toEl = e.relatedTarget;
+            if (toEl && MINI_PREVIEW.activeCard && (toEl === MINI_PREVIEW.activeCard || MINI_PREVIEW.activeCard.contains(toEl))) return;
+            closeMiniPreview();
+        });
 
         function createChannelGuideRow(item, index) {
             const row = document.createElement('div');
@@ -956,7 +1275,7 @@
 
         function openDetail(item, fromHistory = false) {
             stopHeroPreview();
-            clearCardPreview();
+            closeMiniPreview();
             if (!fromHistory) history.pushState({ view: 'detail', title: item.title }, "", `#detail-${item.title.replace(/\s+/g, '-')}`);
             const fBtn = document.getElementById('filterBtn'); if (fBtn) fBtn.style.display = 'none';
             document.querySelectorAll('.view-container').forEach(v => v.classList.remove('active'));
@@ -966,11 +1285,24 @@
             if (item.episodes) {
                 html += `<div style="margin-top:35px; border-bottom:2px solid #262630; padding-bottom:10px; font-weight:700; font-size: 1.2rem; color:white;">Episodios</div><div>`;
                 item.episodes.forEach((ep, i) => {
-                    const h = STATE.hist[item.title]?.eps?.[i]; const pct = h ? (h.time / h.dur) * 100 : 0; const thumb = ep.thumb || bg;
-                    html += `<div class="episode-row" onclick='checkPlay(${JSON.stringify(item.title)}, ${i})'><div class="ep-thumb"><img src="${thumb}" style="width:100%; height:100%; object-fit:cover;" onerror="this.src='${URLS.fallbackImg}'"><i class="fas fa-play" style="position: absolute; top:50%; left:50%; transform:translate(-50%,-50%); color:white; font-size: 1.4rem; text-shadow: 0 0 10px black; opacity: 0.85;"></i>${pct > 0 ? `<div class="ep-prog-bar"><div class="ep-prog-val" style="width:${pct}%"></div></div>` : ''}</div><div style="flex:1;"><h4 style="font-size:1rem; font-weight:600; color:${pct > 90 ? '#aaa' : 'white'}; margin-bottom:4px;">${i + 1}. Episodio ${i + 1}</h4><span style="font-size:0.8rem; color:#888;">42 min</span></div></div>`;
+                    const h = STATE.hist[item.title]?.eps?.[i];
+                    const pct = (h && h.dur) ? (h.time / h.dur) * 100 : 0;
+                    const thumb = ep.thumb || bg;
+                    const epTitle = ep.title ? `${i + 1}. ${ep.title}` : `${i + 1}. Episodio ${i + 1}`;
+                    const knownMin = getEpisodeDurationLabel(ep) || (h?.dur ? `${Math.floor(h.dur / 60)} min` : 'Escaneando...');
+                    html += `<div class="episode-row" onclick='checkPlay(${JSON.stringify(item.title)}, ${i})'><div class="ep-thumb"><img src="${thumb}" style="width:100%; height:100%; object-fit:cover;" onerror="this.src='${URLS.fallbackImg}'"><i class="fas fa-play" style="position: absolute; top:50%; left:50%; transform:translate(-50%,-50%); color:white; font-size: 1.4rem; text-shadow: 0 0 10px black; opacity: 0.85;"></i>${pct > 0 ? `<div class="ep-prog-bar"><div class="ep-prog-val" style="width:${pct}%"></div></div>` : ''}</div><div style="flex:1;"><h4 style="font-size:1rem; font-weight:600; color:${pct > 90 ? '#aaa' : 'white'}; margin-bottom:4px;">${epTitle}</h4><span class="ep-duration-label" data-ep-index="${i}" style="font-size:0.8rem; color:#888;">${knownMin}</span></div></div>`;
                 }); html += '</div>';
             }
             c.innerHTML = html + '</div>';
+
+            if (item.episodes) {
+                item.episodes.forEach((ep, i) => {
+                    if (!getEpisodeDurationLabel(ep) && !STATE.hist[item.title]?.eps?.[i]?.dur && ep.video_url) {
+                        const badgeEl = c.querySelector(`.ep-duration-label[data-ep-index="${i}"]`);
+                        scanEpisodeMetadataDuration(ep.video_url, badgeEl);
+                    }
+                });
+            }
         }
 
         function playMain(title) {
@@ -982,6 +1314,7 @@
 
         function checkPlay(title, idx) {
             const item = DATA.all.find(x => x.title === title);
+            if (!item) return;
             const url = idx === -1 ? item.video_url : item.episodes[idx].video_url;
             let time = (idx === -1) ? (STATE.hist[title]?.time || 0) : (STATE.hist[title]?.eps?.[idx]?.time || 0);
             let dur = (idx === -1) ? (STATE.hist[title]?.dur || 0) : (STATE.hist[title]?.eps?.[idx]?.dur || 0);
@@ -989,10 +1322,14 @@
                 PLAYER.tempResume = { url, title, idx, time, item };
                 document.getElementById('resumeTimeStr').innerText = Math.floor(time / 60) + " min";
                 document.getElementById('resumeModal').style.display = 'flex';
-            } else launchPlayer(url, title, idx, item);
+            } else launchPlayer(url, title, idx, item, 0);
         }
 
-        function confirmResume(yes) { document.getElementById('resumeModal').style.display = 'none'; const { url, title, idx, time, item } = PLAYER.tempResume; launchPlayer(url, title, idx, item, yes ? time : 0); }
+        function confirmResume(yes) {
+            document.getElementById('resumeModal').style.display = 'none';
+            const { url, title, idx, time, item } = PLAYER.tempResume;
+            launchPlayer(url, title, idx, item, yes ? time : 0);
+        }
 
         function toggleMute() { els.video.muted = !els.video.muted; document.getElementById('muteIcon').className = els.video.muted ? 'fas fa-volume-mute' : 'fas fa-volume-up'; }
 
@@ -1022,7 +1359,8 @@
 
         function launchPlayer(url, title, idx, item, startTime = 0, isRetry = false) {
             stopHeroPreview();
-            clearCardPreview();
+            closeMiniPreview();
+
             if (!isRetry) history.pushState({ player: true }, null, "");
             PLAYER.active = true; PLAYER.item = item; PLAYER.epIdx = idx; PLAYER.url = url; PLAYER.startTime = startTime; PLAYER.fakeLoading = true;
             
@@ -1203,6 +1541,7 @@
         function clearFavs() { if (confirm('¿Borrar historial y favoritos?')) { STATE.favs = []; STATE.hist = {}; localStorage.setItem('favs', '[]'); localStorage.setItem('hist', '{}'); navTo('home'); } }
 
         document.getElementById('searchInput').oninput = (e) => {
+            closeMiniPreview();
             const term = e.target.value.toLowerCase().trim(); const searchGrid = document.getElementById('search-grid'); searchGrid.innerHTML = '';
             if (term.length > 0) {
                 const results = DATA.all.filter(item => item.title.toLowerCase().includes(term) || (item.genre && item.genre.some(g => g.toLowerCase().includes(term))));
@@ -1233,6 +1572,7 @@
             });
         }
         function applyGenreFilter(genre, type) {
+            closeMiniPreview();
             const source = type === 'series' ? DATA.series : DATA.movies;
             if (genre === null) { STATE.list = source; document.getElementById('catalogTitle').innerText = type.toUpperCase(); } 
             else { STATE.list = source.filter(x => x.genre && x.genre.includes(genre)); document.getElementById('catalogTitle').innerText = `${genre}`; }
