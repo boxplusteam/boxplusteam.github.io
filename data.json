@@ -2,6 +2,104 @@
 
 
   {
+  "title": "Los Mosqueteros",
+  "original_title": "",
+  "year": 2014,
+  "genre": [
+    "Acción",
+    "aventura",
+    "drama",
+    "histórico",
+    "capa y espada",
+    "romance"
+  ],
+  "coverImage": "https://imgs.search.brave.com/cX7QEJi7jC9TQYKT8lbOT71yhXSeZAfq85SBb1wGbEY/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL1Mv/cHYtdGFyZ2V0LWlt/YWdlcy9lN2M3YzM3/NTkzNDY5NDk3NTcw/MzBkZWI4YjFiYmEy/ZjdmODdiZmNhNGUz/ZjQxMzdmYWZmMGM4/NGUxYWU2ODEyLmpw/Zw",
+  "description": "The Musketeers (Los mosqueteros) es una serie de acción y drama histórico británica de 3 temporadas (30 episodios) emitida en BBC One entre el 19 de enero de 2014 y el 1 de agosto de 2016. ⁠ Coproducida por BBC America y BBC Worldwide, creada por Adrian Hodges y filmada en la República Checa.",
+  "episodes": [
+    {
+      "episode": 1,
+      "season": 1,
+      "title": "1x01",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/1x-02_20261212/1x01.mp4"
+    },
+    {
+      "episode": 2,
+      "season": 1,
+      "title": "1x02",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/1x-02_20261212/1x02.mp4"
+    },
+    {
+      "episode": 3,
+      "season": 1,
+      "title": "1x03",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/1x-02_20261212/1x03.mp4"
+    },
+    {
+      "episode": 4,
+      "season": 1,
+      "title": "1x04",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/1x-02_20261212/1x04.mp4"
+    },
+    {
+      "episode": 5,
+      "season": 1,
+      "title": "1x05",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/1x-02_20261212/1x05.mp4"
+    },
+    {
+      "episode": 6,
+      "season": 1,
+      "title": "1x06",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/1x-02_20261212/1x06.mp4"
+    },
+    {
+      "episode": 7,
+      "season": 1,
+      "title": "1x07",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/1x-02_20261212/1x07.mp4"
+    },
+    {
+      "episode": 8,
+      "season": 1,
+      "title": "1x08",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/1x-02_20261212/1x08.mp4"
+    },
+    {
+      "episode": 9,
+      "season": 1,
+      "title": "1x09",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/1x-02_20261212/1x09.mp4"
+    },
+    {
+      "episode": 10,
+      "season": 1,
+      "title": "1x10",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/1x-02_20261212/1x10.mp4"
+    }
+  ]
+},
+
+  {
     "title": "LA MALDICIÓN DE QUINTO PARTIDOcomedia",
     "description": "",
     "year": null,
