@@ -1,127 +1,633 @@
+
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vortex Descargas</title>
+    <meta name="theme-color" content="#080808">
+
+    <meta name="description" content="VORTEX - Descargas, herramientas y acceso a la versión web.">
+
+    <title>VORTEX | Descargas</title>
+
+    <!-- FUENTES -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+
     <style>
-        /* Estilos generales y fondo negro */
-        body {
+
+        * {
             margin: 0;
             padding: 0;
-            background-color: #000000;
-            color: #ffffff;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            height: 100vh;
-            overflow: hidden;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #050505;
+            color: white;
+            font-family: 'Rajdhani', sans-serif;
+            min-height: 100vh;
+            overflow-x: hidden;
             position: relative;
         }
 
-        /* Efecto de fondo animado */
+        /* FONDO ANIMADO */
+
         .efecto-fondo {
-            position: absolute;
+            position: fixed;
             top: -50%;
             left: -50%;
             width: 200%;
             height: 200%;
-            background: radial-gradient(circle, rgba(40,40,40,1) 0%, rgba(0,0,0,1) 60%);
-            animation: rotarFondo 15s linear infinite;
-            z-index: -1;
+
+            background:
+                radial-gradient(
+                    circle at center,
+                    rgba(100, 0, 0, 0.18) 0%,
+                    rgba(20, 0, 0, 0.15) 30%,
+                    #000 65%
+                );
+
+            animation: rotarFondo 25s linear infinite;
+            z-index: -2;
+            pointer-events: none;
+        }
+
+        .efecto-fondo::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+
+            background-image:
+                linear-gradient(
+                    rgba(255,255,255,.015) 1px,
+                    transparent 1px
+                ),
+                linear-gradient(
+                    90deg,
+                    rgba(255,255,255,.015) 1px,
+                    transparent 1px
+                );
+
+            background-size: 45px 45px;
         }
 
         @keyframes rotarFondo {
-            0% { transform: rotate(0deg); }
-            100% { transform: rotate(360deg); }
+            from {
+                transform: rotate(0deg);
+            }
+
+            to {
+                transform: rotate(360deg);
+            }
         }
 
-        /* Estilo del título VORTEX */
+        /* CABECERA */
+
+        header {
+            text-align: center;
+            padding: 75px 20px 35px;
+        }
+
         h1 {
-            font-size: 5rem;
-            letter-spacing: 10px;
-            text-transform: uppercase;
-            margin-bottom: 50px;
-            text-shadow: 0 0 20px rgba(255, 255, 255, 0.8), 0 0 40px rgba(255, 255, 255, 0.5);
+            font-family: 'Orbitron', sans-serif;
+            font-size: clamp(3rem, 10vw, 6rem);
+            font-weight: 900;
+            letter-spacing: 12px;
+            color: #fff;
+
+            text-shadow:
+                0 0 15px rgba(255,255,255,.7),
+                0 0 35px rgba(255,0,0,.7);
+
             animation: latido 2s ease-in-out infinite alternate;
         }
 
         @keyframes latido {
-            0% { transform: scale(1); text-shadow: 0 0 20px rgba(255, 255, 255, 0.8); }
-            100% { transform: scale(1.05); text-shadow: 0 0 30px rgba(255, 255, 255, 1), 0 0 50px rgba(255, 255, 255, 0.8); }
+            from {
+                transform: scale(1);
+            }
+
+            to {
+                transform: scale(1.035);
+
+                text-shadow:
+                    0 0 25px white,
+                    0 0 55px red;
+            }
         }
 
-        /* Contenedor de botones */
+        .subtitulo {
+            color: #aaa;
+            font-size: 1.2rem;
+            letter-spacing: 5px;
+            margin-top: 15px;
+            text-transform: uppercase;
+        }
+
+        .linea {
+            width: 100px;
+            height: 3px;
+            margin: 25px auto;
+            background: #ff0000;
+            box-shadow: 0 0 15px red;
+        }
+
+        /* CONTENIDO */
+
+        main {
+            width: min(1100px, 92%);
+            margin: auto;
+            padding-bottom: 60px;
+        }
+
+        .seccion-titulo {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 1.35rem;
+            letter-spacing: 3px;
+            text-align: center;
+            margin: 45px 0 25px;
+            text-transform: uppercase;
+        }
+
+        .seccion-titulo span {
+            color: #ff2020;
+        }
+
+        /* BOTONES */
+
         .botones {
             display: flex;
-            gap: 30px;
+            gap: 20px;
             flex-wrap: wrap;
             justify-content: center;
-            z-index: 1;
         }
 
-        /* Estilo base de los botones */
         .btn {
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+
             text-decoration: none;
-            padding: 15px 40px;
-            font-size: 1.2rem;
-            font-weight: bold;
-            border-radius: 50px;
+            padding: 15px 32px;
+
+            font-size: 1.1rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+
+            border-radius: 8px;
             text-transform: uppercase;
-            transition: all 0.3s ease;
+
+            transition: .3s;
+            position: relative;
+            overflow: hidden;
+
+            font-family: 'Orbitron', sans-serif;
+            text-align: center;
+        }
+
+        /* ROJO */
+
+        .btn-rojo {
+            background: #e60000;
+            color: white;
+            border: 1px solid red;
+
+            box-shadow:
+                0 0 18px rgba(255,0,0,.3);
+        }
+
+        .btn-rojo:hover {
+            background: #080808;
+            color: #ff2222;
+
+            box-shadow:
+                0 0 30px red;
+
+            transform: translateY(-5px);
+        }
+
+        /* ANDROID */
+
+        .btn-android {
+            background: #3ddc84;
+            color: #000;
+            border: 1px solid #3ddc84;
+
+            box-shadow:
+                0 0 18px rgba(61,220,132,.3);
+        }
+
+        .btn-android:hover {
+            background: #080808;
+            color: #3ddc84;
+
+            transform: translateY(-5px);
+
+            box-shadow:
+                0 0 30px #3ddc84;
+        }
+
+        /* WINDOWS */
+
+        .btn-windows {
+            background: #111;
+            color: white;
+            border: 1px solid #ff2020;
+
+            box-shadow:
+                0 0 15px rgba(255,0,0,.2);
+        }
+
+        .btn-windows:hover {
+            background: #e60000;
+
+            box-shadow:
+                0 0 25px red;
+
+            transform: translateY(-5px);
+        }
+
+        /* TARJETAS */
+
+        .herramientas {
+            display: grid;
+
+            grid-template-columns:
+                repeat(auto-fit, minmax(230px, 1fr));
+
+            gap: 22px;
+        }
+
+        .tarjeta {
+            background:
+                linear-gradient(145deg, #171717, #090909);
+
+            border: 1px solid #292929;
+            border-radius: 14px;
+
+            padding: 28px 22px;
+
+            text-align: center;
+            transition: .3s;
+
             position: relative;
             overflow: hidden;
         }
 
-        /* Botón Rojo (PC) */
-        .btn-rojo {
-            background-color: #ff0000;
-            color: #ffffff;
-            border: 2px solid #ff0000;
-            box-shadow: 0 0 15px rgba(255, 0, 0, 0.5);
+        .tarjeta::before {
+            content: "";
+
+            position: absolute;
+            top: 0;
+            left: 0;
+
+            width: 100%;
+            height: 2px;
+
+            background:
+                linear-gradient(
+                    90deg,
+                    transparent,
+                    red,
+                    transparent
+                );
         }
 
-        .btn-rojo:hover {
-            background-color: #000000;
-            color: #ff0000;
-            box-shadow: 0 0 30px rgba(255, 0, 0, 1);
-            transform: translateY(-5px);
+        .tarjeta:hover {
+            transform: translateY(-7px);
+
+            border-color: #ff2222;
+
+            box-shadow:
+                0 0 25px rgba(255,0,0,.18);
         }
 
-        /* Botón Android */
-        .btn-android {
-            background-color: #3ddc84; /* Color oficial de Android */
-            color: #000000;
-            border: 2px solid #3ddc84;
-            box-shadow: 0 0 15px rgba(61, 220, 132, 0.5);
+        .icono {
+            font-size: 2.8rem;
+            margin-bottom: 15px;
         }
 
-        .btn-android:hover {
-            background-color: #000000;
-            color: #3ddc84;
-            box-shadow: 0 0 30px rgba(61, 220, 132, 1);
-            transform: translateY(-5px);
+        .tarjeta h3 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 1rem;
+            margin-bottom: 12px;
+            letter-spacing: 1px;
         }
+
+        .tarjeta p {
+            color: #aaa;
+            font-size: 1.05rem;
+            line-height: 1.5;
+
+            min-height: 65px;
+            margin-bottom: 20px;
+        }
+
+        .tarjeta .btn {
+            width: 100%;
+            padding: 12px 10px;
+            font-size: .85rem;
+        }
+
+        /* ETIQUETAS */
+
+        .etiqueta {
+            display: inline-block;
+
+            color: #ff3838;
+            border: 1px solid #681010;
+
+            padding: 5px 12px;
+            border-radius: 20px;
+
+            font-size: .8rem;
+            margin-bottom: 15px;
+
+            letter-spacing: 1px;
+        }
+
+        /* AVISO LEGAL */
+
+        .aviso {
+            margin-top: 45px;
+            padding: 25px;
+
+            border: 1px solid #292929;
+            border-left: 3px solid #e60000;
+
+            border-radius: 8px;
+
+            background: rgba(20,20,20,.85);
+            text-align: center;
+        }
+
+        .aviso h3 {
+            font-family: 'Orbitron', sans-serif;
+            color: #ff3030;
+
+            margin-bottom: 12px;
+            font-size: 1rem;
+        }
+
+        .aviso p {
+            color: #aaa;
+            font-size: 1.05rem;
+            line-height: 1.7;
+        }
+
+        /* PIE DE PÁGINA */
+
+        footer {
+            text-align: center;
+            padding: 25px 15px;
+
+            border-top: 1px solid #222;
+
+            color: #666;
+            font-size: .95rem;
+            letter-spacing: 1px;
+        }
+
+        footer span {
+            color: #ff2020;
+        }
+
+        /* MÓVILES */
+
+        @media(max-width: 600px) {
+
+            header {
+                padding-top: 55px;
+            }
+
+            h1 {
+                letter-spacing: 5px;
+            }
+
+            .subtitulo {
+                font-size: .95rem;
+                letter-spacing: 2px;
+            }
+
+            .btn {
+                width: 100%;
+                font-size: .95rem;
+            }
+
+            .botones {
+                gap: 13px;
+            }
+
+            .seccion-titulo {
+                font-size: 1.1rem;
+            }
+        }
+
+        /* ACCESIBILIDAD */
+
+        @media (prefers-reduced-motion: reduce) {
+            *,
+            *::before,
+            *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                scroll-behavior: auto !important;
+                transition-duration: 0.01ms !important;
+            }
+        }
+
     </style>
 </head>
+
 <body>
 
-    <!-- Animación de fondo -->
+    <!-- FONDO -->
+
     <div class="efecto-fondo"></div>
 
-    <!-- Título principal -->
-    <h1>Vortex</h1>
+    <!-- CABECERA -->
 
-    <!-- Botones de descarga -->
-    <div class="botones">
-        <!-- Enlace a Mediafire para PC -->
-        <a href="v.html" class="btn btn-rojo" target="_blank" rel="noopener noreferrer">VER VERSION WEB</a>
-        
-        <!-- Enlace a Google Play para Android -->
-        <a href="https://play.google.com/store/apps/details?id=box.plus3&hl=es" class="btn btn-android" target="_blank" rel="noopener noreferrer">Descargar para Android</a>
-    </div>
+    <header>
+
+        <h1>VORTEX</h1>
+
+        <div class="subtitulo">
+            Descargas oficiales y herramientas
+        </div>
+
+        <div class="linea"></div>
+
+    </header>
+
+    <main>
+
+        <!-- ACCESO VORTEX -->
+
+        <h2 class="seccion-titulo">
+            <span>01.</span> Acceso Vortex
+        </h2>
+
+        <div class="botones">
+
+            <!-- VERSION WEB -->
+
+            <a href="v.html"
+               class="btn btn-rojo"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                VER VERSIÓN WEB
+
+            </a>
+
+            <!-- ANDROID -->
+
+            <a href="https://play.google.com/store/apps/details?id=box.plus3&hl=es"
+               class="btn btn-android"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                DESCARGAR ANDROID
+
+            </a>
+
+            <!-- WINDOWS EXE -->
+
+            <a href="https://www.mediafire.com/file/91x0iv2n5m8o3e6/vortex.exe/file"
+               class="btn btn-windows"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                DESCARGAR WINDOWS .EXE
+
+            </a>
+
+        </div>
+
+
+        <!-- PROGRAMAS NECESARIOS -->
+
+        <h2 class="seccion-titulo">
+            <span>02.</span> Programas necesarios
+        </h2>
+
+        <div class="herramientas">
+
+            <!-- ACE STREAM -->
+
+            <div class="tarjeta">
+
+                <div class="icono">▶</div>
+
+                <span class="etiqueta">
+                    REPRODUCTOR
+                </span>
+
+                <h3>ACE STREAM</h3>
+
+                <p>
+                    Reproductor necesario para acceder a determinados
+                    contenidos y enlaces compatibles con Ace Stream.
+                </p>
+
+                <a href="https://acestream.org/"
+                   class="btn btn-rojo"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    DESCARGAR
+
+                </a>
+
+            </div>
+
+
+            <!-- WARP -->
+
+            <div class="tarjeta">
+
+                <div class="icono">🌐</div>
+
+                <span class="etiqueta">
+                    CONEXIÓN
+                </span>
+
+                <h3>WARP 1.1.1.1</h3>
+
+                <p>
+                    Aplicación de Cloudflare para mejorar la privacidad
+                    de la conexión y utilizar su servicio DNS.
+                </p>
+
+                <a href="https://developers.cloudflare.com/warp-client/get-started/windows/"
+                   class="btn btn-rojo"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    DESCARGAR
+
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- AVISO -->
+
+        <div class="aviso">
+
+            <h3>
+                ⚠ INFORMACIÓN IMPORTANTE
+            </h3>
+
+            <p>
+
+                VORTEX no aloja, almacena ni distribuye archivos
+                multimedia o contenidos en sus propios servidores.
+
+                Esta plataforma es una recopilación de enlaces y
+                recursos disponibles públicamente en Internet y
+                alojados en servidores de terceros.
+
+                <br><br>
+
+                VORTEX no aloja ningún contenido propio.
+                Los enlaces, archivos, servicios y programas externos
+                pertenecen a sus respectivos desarrolladores o
+                propietarios.
+
+                <br><br>
+
+                VORTEX no se responsabiliza de la disponibilidad,
+                modificaciones o funcionamiento de los servicios
+                externos enlazados.
+
+            </p>
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        © 2026 <span>VORTEX</span> |
+        Todos los derechos reservados.
+
+        <br><br>
+
+        <span>
+            Recopilación de recursos externos.
+        </span>
+
+    </footer>
 
 </body>
 </html>
