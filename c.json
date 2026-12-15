@@ -21,6 +21,12 @@
       "tipo": "m3u"
     },
 
+      {
+      "nombre": "Pluto TV LIVE",
+      "url": "https://raw.githubusercontent.com/OwnerPlugins/pluto-tv-m3u/refs/heads/main/pluto-live-ES.m3u",
+      "tipo": "m3u"
+    },
+    
     {
       "nombre": "Lista Markellinks",
       "url": "https://listam3u.markellinks.app/lista.m3u",
