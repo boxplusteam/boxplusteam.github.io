@@ -42511,7 +42511,7 @@
      },
      
      {
-  "title": "Huntik",
+  "title": "Huntik: Secrets & Seekers",
   "coverImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWd3VIBv9zTgqbT5nB483UXwc-JVTFwVEr1A&s",
   "description": "Huntik es una serie de aventura de acción y drama sobre un grupo de buscadores que viajan por todo el mundo en busca de amuletos antiguos que pueden invocar diferentes tipos de titanes.",
   "genre": ["Accion", "Drama", "Romance" ],
@@ -42645,7 +42645,215 @@
     "episode": 26,
     "title": "La misión",
     "video_url": "https://archive.org/download/ben-10-episodio-03-el-krakken_202512/26%20La%20misi%C3%B3n.mp4"
-  }
+  },
+  {
+      "episode": 1,
+      "season": 2,
+      "title": "01 La entrada a huntik",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/13-shophie-a-prueba_202612/Temporada%202/01%20La%20entrada%20a%20huntik.mp4"
+    },
+    {
+      "episode": 2,
+      "season": 2,
+      "title": "02 La torre de nostradamus",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/13-shophie-a-prueba_202612/Temporada%202/02%20La%20torre%20de%20nostradamus.mp4"
+    },
+    {
+      "episode": 3,
+      "season": 2,
+      "title": "03 La cueva de los casterwill",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/13-shophie-a-prueba_202612/Temporada%202/03%20La%20cueva%20de%20los%20casterwill.mp4"
+    },
+    {
+      "episode": 4,
+      "season": 2,
+      "title": "04 El caballero de la hoja de la voluntad",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/13-shophie-a-prueba_202612/Temporada%202/04%20El%20caballero%20de%20la%20hoja%20de%20la%20voluntad.mp4"
+    },
+    {
+      "episode": 5,
+      "season": 2,
+      "title": "05 Buscando a void",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/13-shophie-a-prueba_202612/Temporada%202/05%20Buscando%20a%20void.mp4"
+    },
+    {
+      "episode": 6,
+      "season": 2,
+      "title": "06 El espiral de sangre",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/13-shophie-a-prueba_202612/Temporada%202/06%20El%20espiral%20de%20sangre.mp4"
+    },
+    {
+      "episode": 7,
+      "season": 2,
+      "title": "07 Den contra harrison",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/13-shophie-a-prueba_202612/Temporada%202/07%20Den%20contra%20harrison.mp4"
+    },
+    {
+      "episode": 8,
+      "season": 2,
+      "title": "08 El titan legendario del destino",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/13-shophie-a-prueba_202612/Temporada%202/08%20El%20titan%20legendario%20del%20destino.mp4"
+    },
+    {
+      "episode": 9,
+      "season": 2,
+      "title": "09 La mision de zhalia",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/13-shophie-a-prueba_202612/Temporada%202/09%20La%20mision%20de%20zhalia.mp4"
+    },
+    {
+      "episode": 10,
+      "season": 2,
+      "title": "10 Los Chicos Seran Buscadores",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/13-shophie-a-prueba_202612/Temporada%202/10%20Los%20Chicos%20Seran%20Buscadores.mp4"
+    },
+    {
+      "episode": 11,
+      "season": 2,
+      "title": "11 La conexión casterwill",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/13-shophie-a-prueba_202612/Temporada%202/11%20La%20conexi%C3%B3n%20casterwill.mp4"
+    },
+    {
+      "episode": 12,
+      "season": 2,
+      "title": "12 El titán en el templo del sol",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/13-shophie-a-prueba_202612/Temporada%202/12%20El%20tit%C3%A1n%20en%20el%20templo%20del%20sol.mp4"
+    },
+    {
+      "episode": 13,
+      "season": 2,
+      "title": "13 Shophie A Prueba",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/13-shophie-a-prueba_202612/Temporada%202/13%20Shophie%20A%20Prueba.mp4"
+    },
+    {
+      "episode": 14,
+      "season": 2,
+      "title": "14 La guerra del espiral",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/13-shophie-a-prueba_202612/Temporada%202/14%20La%20guerra%20del%20espiral.mp4"
+    },
+    {
+      "episode": 15,
+      "season": 2,
+      "title": "15 ¡La plaga de los gremlows!",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/13-shophie-a-prueba_202612/Temporada%202/15%20%C2%A1La%20plaga%20de%20los%20gremlows%21.mp4"
+    },
+    {
+      "episode": 16,
+      "season": 2,
+      "title": "16 El poder de umbra",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/13-shophie-a-prueba_202612/Temporada%202/16%20El%20poder%20de%20umbra.mp4"
+    },
+    {
+      "episode": 17,
+      "season": 2,
+      "title": "17 El liderazgo de lok",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/13-shophie-a-prueba_202612/Temporada%202/17%20El%20liderazgo%20de%20lok.mp4"
+    },
+    {
+      "episode": 18,
+      "season": 2,
+      "title": "18 La isla sin magia",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/13-shophie-a-prueba_202612/Temporada%202/18%20La%20isla%20sin%20magia.mp4"
+    },
+    {
+      "episode": 19,
+      "season": 2,
+      "title": "19 Las cenizas del fénix",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/13-shophie-a-prueba_202612/Temporada%202/19%20Las%20cenizas%20del%20f%C3%A9nix.mp4"
+    },
+    {
+      "episode": 20,
+      "season": 2,
+      "title": "20 Un aliado de la organización",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/13-shophie-a-prueba_202612/Temporada%202/20%20Un%20aliado%20de%20la%20organizaci%C3%B3n.mp4"
+    },
+    {
+      "episode": 21,
+      "season": 2,
+      "title": "21 El secreto de rassimov",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/13-shophie-a-prueba_202612/Temporada%202/21%20El%20secreto%20de%20rassimov.mp4"
+    },
+    {
+      "episode": 22,
+      "season": 2,
+      "title": "22 De vuelta a casa",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/13-shophie-a-prueba_202612/Temporada%202/22%20De%20vuelta%20a%20casa.mp4"
+    },
+    {
+      "episode": 23,
+      "season": 2,
+      "title": "23 Palabras de eathon",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/13-shophie-a-prueba_202612/Temporada%202/23%20Palabras%20de%20eathon.mp4"
+    },
+    {
+      "episode": 24,
+      "season": 2,
+      "title": "24 La marca de el espiral",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/13-shophie-a-prueba_202612/Temporada%202/24%20La%20marca%20de%20el%20espiral.mp4"
+    },
+    {
+      "episode": 25,
+      "season": 2,
+      "title": "25 Lok y el traidor",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/13-shophie-a-prueba_202612/Temporada%202/25%20Lok%20y%20el%20traidor.mp4"
+    },
+    {
+      "episode": 26,
+      "season": 2,
+      "title": "26 El regreso de dante",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/13-shophie-a-prueba_202612/Temporada%202/26%20El%20regreso%20de%20dante.mp4"
+    }
  ]
 },
     
