@@ -26,6 +26,12 @@
       "url": "https://raw.githubusercontent.com/BuddyChewChew/pluto/refs/heads/main/pluto_es.m3u",
       "tipo": "m3u"
     },
+
+        {
+      "nombre": "IPTV FREE",
+      "url": "https://raw.githubusercontent.com/Free-TV/IPTV/refs/heads/master/playlists/playlist_spain.m3u8",
+      "tipo": "m3u"
+    },
     
     {
       "nombre": "Lista Markellinks",
