@@ -11,11 +11,7 @@
       "tipo": "json"
     },
     
-    {
-      "nombre": "solo futbol",
-      "url": "https://raw.githubusercontent.com/la22lo/sports/refs/heads/main/futbol.m3u",
-      "tipo": "m3u"
-    },
+  
     
     {
       "nombre": "Samsung TV Plus",
