@@ -58,11 +58,6 @@
       "nombre": "Agenda Deportiva Principal",
       "url": "https://raw.githubusercontent.com/Icastresana/lista1/main/eventos.m3u",
       "tipo": "m3u"
-    },
-        {
-      "nombre": "Agenda Deportiva Secundaria",
-      "url": "https://raw.githubusercontent.com/yIsus-mEx/Af1ciONadOs.TvGRaM/refs/heads/main/Eventos.Deportivos.2026.w3u",
-      "tipo": "json"
     }
   ]
 }
