@@ -5,7 +5,14 @@
       "url": "https://www.tdtchannels.com/lists/tv.json",
       "tipo": "json"
     },
-     
+
+       {
+      "nombre": "SOLO FUTBOL",
+      "url": "https://raw.githubusercontent.com/la22lo/sports/refs/heads/main/futbol.m3u",
+      "tipo": "m3u"
+    },
+    
+    
         
     {
       "nombre": "ACE",
