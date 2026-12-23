@@ -11,7 +11,14 @@
       "tipo": "json"
     },
     
-  
+
+      
+    {
+      "nombre": "ACE",
+      "url": "https://raw.githubusercontent.com/boxplusteam/boxplusteam.github.io/refs/heads/main/ace.m3u8",
+      "tipo": "m3u"
+    },
+    
     
     {
       "nombre": "Samsung TV Plus",
