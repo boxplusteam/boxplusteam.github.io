@@ -1,7 +1,165 @@
 [
 
 
-
+{
+  "title": "Bakugan: Nueva Vestroia",
+  "original_title": "Bakugan Battle Brawlers: New Vestroia",
+  "year": "2009",
+  "genre": [
+    "Anime",
+    "Acción",
+    "Aventura",
+    "Ciencia ficción"
+  ],
+  "coverImage": "https://imgs.search.brave.com/2sJZHqr6zRuYbgIpveChDPzYbYxlkTjJb1TU8R2M5Fo/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jYW52/YXMtbGIudHViaXR2/LmNvbS9vcHRzL3Vh/aFRyX19SY0FKSHhB/PT0vNjg5M2RiMTIt/YzA2OS00ZWQ1LWI4/NDMtYjY0OTk2MjY4/MDkzL0NJQUtFTkFG/T2dVeExqRXVPUT09",
+  "description": "Segunda temporada de Bakugan: Dan y los Peleadores regresan para liberar a Nueva Vestroia del control de los Vestals y la Iniciativa Vexos.",
+  "episodes": [
+    {
+      "episode": 1,
+      "season": 1,
+      "title": "La invasión de los vestals",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/01.-la-invasion-de-los-vestals/01.La%20invasi%C3%B3n%20de%20los%20vestals.ia.mp4"
+    },
+    {
+      "episode": 2,
+      "season": 1,
+      "title": "Enfrentando a Ace",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/01.-la-invasion-de-los-vestals/02.Enfrentando%20a%20Ace.mp4"
+    },
+    {
+      "episode": 3,
+      "season": 1,
+      "title": "Psicosis",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/01.-la-invasion-de-los-vestals/03.Psicosis.mp4"
+    },
+    {
+      "episode": 4,
+      "season": 1,
+      "title": "La misión de Marucho",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/01.-la-invasion-de-los-vestals/04.La%20misi%C3%B3n%20de%20Marucho.mp4"
+    },
+    {
+      "episode": 5,
+      "season": 1,
+      "title": "El sabor de la derrota",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/01.-la-invasion-de-los-vestals/05.El%20sabor%20de%20la%20derrota.mp4"
+    },
+    {
+      "episode": 6,
+      "season": 1,
+      "title": "El regreso de un amigo",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/01.-la-invasion-de-los-vestals/06.El%20regreso%20de%20un%20amigo.mp4"
+    },
+    {
+      "episode": 7,
+      "season": 1,
+      "title": "Ciber - Pesadilla",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/01.-la-invasion-de-los-vestals/07.Ciber%20-%20Pesadilla.mp4"
+    },
+    {
+      "episode": 8,
+      "season": 1,
+      "title": "Cual es el plan",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/01.-la-invasion-de-los-vestals/08.Cual%20es%20el%20plan.mp4"
+    },
+    {
+      "episode": 9,
+      "season": 1,
+      "title": "Corriendo por la libertad",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/01.-la-invasion-de-los-vestals/09.Corriendo%20por%20la%20libertad.mp4"
+    },
+    {
+      "episode": 10,
+      "season": 1,
+      "title": "El visitante sorpresa",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/01.-la-invasion-de-los-vestals/10.El%20visitante%20sorpresa.mp4"
+    },
+    {
+      "episode": 11,
+      "season": 1,
+      "title": "Cruzando El Portal",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/01.-la-invasion-de-los-vestals/11.Cruzando%20El%20Portal.mp4"
+    },
+    {
+      "episode": 12,
+      "season": 1,
+      "title": "Desenmascarado",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/01.-la-invasion-de-los-vestals/12.Desenmascarado.mp4"
+    },
+    {
+      "episode": 13,
+      "season": 1,
+      "title": "Voces en la noche",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/01.-la-invasion-de-los-vestals/13.Voces%20en%20la%20noche.mp4"
+    },
+    {
+      "episode": 14,
+      "season": 1,
+      "title": "Duelo en las dunas",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/01.-la-invasion-de-los-vestals/14.Duelo%20en%20las%20dunas.mp4"
+    },
+    {
+      "episode": 15,
+      "season": 1,
+      "title": "El peleador restante",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/01.-la-invasion-de-los-vestals/15.El%20peleador%20restante.mp4"
+    },
+    {
+      "episode": 16,
+      "season": 1,
+      "title": "Muestrame tu poder",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/01.-la-invasion-de-los-vestals/16.Muestrame%20tu%20poder.mp4"
+    },
+    {
+      "episode": 17,
+      "season": 1,
+      "title": "Amigo, Dónde está mi bakugan",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/01.-la-invasion-de-los-vestals/17.Amigo%2C%20D%C3%B3nde%20est%C3%A1%20mi%20bakugan.mp4"
+    },
+    {
+      "episode": 18,
+      "season": 1,
+      "title": "Adios, Adiós Bakugan",
+      "description": "",
+      "image_url": "",
+      "video_url": "https://archive.org/download/01.-la-invasion-de-los-vestals/18.Adios%2C%20Adi%C3%B3s%20Bakugan.mp4"
+    }
+  ]
+},
 
 
 {
