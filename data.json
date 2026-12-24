@@ -1,5 +1,20 @@
 [
 
+{
+    "title": "El libro verde",
+      "description": "En los años 60, un rudo portero italoamericano es contratado como chófer de un refinado pianista afroamericano para una gira de conciertos por el sur de Estados Unidos, guiándose por el Libro Verde para viajeros negros.",
+        "year": 2018,
+          "studio": "",
+            "coverImage": "https://imgs.search.brave.com/SHguzbKxWN8hbMbx1CbFFy_JqNu9jwMtgydMtRiHqUM/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9lcy53/ZWIuaW1nMi5hY3N0/YS5uZXQvY18zMTBf/NDIwL3BpY3R1cmVz/LzE4LzExLzIwLzE3/LzM3LzA0MjYxNTUu/anBn",
+              "genre": [
+                  "Drama",
+                      "Comedia",
+                          "Biografía"
+                            ],
+                              "video_url": "https://archive.org/download/el-libro-verde/el%20Libro%20%20verde.mp4"
+},
+
+
 
 {
   "title": "Bakugan: Nueva Vestroia",
