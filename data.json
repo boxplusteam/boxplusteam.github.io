@@ -1,6 +1,586 @@
 [
 
 
+  
+  
+  {
+    "title": "proyecto extracción",
+    "year": "2023",
+    "coverImage": "https://image.tmdb.org/t/p/original/wqwDKolEd9lhrPGWwqTCpwJc2aT.jpg",
+    "video_url": "https://dl.dropbox.com/scl/fi/af7jkq4ook02mhqveu3sm/134e.mp4?rlkey=vb7cd1pze3k31p3707kiqcbe6&st=l23j3fto&dl=0"
+  },
+  {
+    "title": "dobles de acción",
+    "year": "2023",
+    "coverImage": "https://image.tmdb.org/t/p/original/arF1VcDtjuK4AV43FSQNKOl0J23.jpg",
+    "video_url": "https://dl.dropbox.com/scl/fi/irhi8r05z671ydt6hx7e6/18ed88r8r.mp4?rlkey=4mpxtgcgnj87qruq8wxczhe7l&st=w7s5bwfk&dl=0"
+  },
+  {
+    "title": "Avalancha",
+    "year": "2019",
+    "coverImage": "https://image.tmdb.org/t/p/original/iT84QV70fF4WfMM1UERJI3QWb7A.jpg",
+    "video_url": "https://dl.dropbox.com/scl/fi/1tq0b6zan4sscu4tfcost/2019.mp4?rlkey=bnb4ajiweon6w7yvs2046dj4b&st=1tojk3cr&dl=0"
+  },
+  {
+    "title": "El misterio del dragón",
+    "year": "2019",
+    "coverImage": "https://image.tmdb.org/t/p/original/hM0FtHli2m2R9qqxPnIkdG2FZi9.jpg",
+    "video_url": "https://dl.dropbox.com/scl/fi/5sdwgupmliovsq8vrxsfv/2019a2.mp4?rlkey=10klyxeoa6l13i82kk21e4cfo&st=5rm9aypc&dl=0"
+  },
+  {
+    "title": "enemigo inmortal",
+    "year": "2017",
+    "coverImage": "https://image.tmdb.org/t/p/original/zVkZaPOlSnoxkAPtYQzCmsTzz1z.jpg",
+    "video_url": "https://archive.org/download/peliculas-completas-en-espanol-latino-castellano-enemigo-inmortal-jackie-chan-ci/--%20Pel%C3%ADculas%20completas%20en%20espa%C3%B1ol%20Latino%20%28castellano%29_EnemigoInmortal%20_Jackie%20Chan_Ciencia%20Ficcion%28480P%29_1.ia.mp4"
+  },
+  {
+    "title": "el implacable",
+    "year": "2017",
+    "coverImage": "https://image.tmdb.org/t/p/original/jaTjBYwb8xyRTXnzcws13imJKa8.jpg",
+    "video_url": "https://dl.dropbox.com/scl/fi/lhp28bbtcb22wuers7dph/2017a1.mp4?rlkey=8s9hxkcvd5q4x78u1gc2js4tl&st=dap3ulzo&dl=0"
+  },
+  {
+    "title": "Kung Fu Yoga",
+    "year": "2017",
+    "coverImage": "https://image.tmdb.org/t/p/original/9IzVU7cx5YGIFGXSCoGKh9piozq.jpg",
+    "video_url": "https://dl.dropbox.com/scl/fi/1wvkz0nypj32d1fnb6c3o/2017b1.mp4?rlkey=rs5hwnisb839ujqdt4wvn5lc2&st=hmp8bh0x&dl=0"
+  },
+  {
+    "title": "Una Pareja Dispareja",
+    "year": "2016",
+    "coverImage": "https://image.tmdb.org/t/p/original/wdcHuUjpmmSYDasSBkFhUWSynlG.jpg",
+    "video_url": "https://dl.dropbox.com/scl/fi/12wletls5aoc2c1fc67pw/2016.mp4?rlkey=9rp4uje3skgvnrdqsj1dyssfb&st=dr9bur7h&dl=0"
+  },
+  {
+    "title": "Dragon Blade",
+    "year": "2015",
+    "coverImage": "https://image.tmdb.org/t/p/original/bNLYneTNnlfjf0jVUADlqA7RXaf.jpg",
+    "video_url": "https://dl.dropbox.com/scl/fi/4rlxig1fazk907x51gpm4/2015.mp4?rlkey=cb740z4i2634864ontcgte6kb&st=87985aln&dl=0"
+  },
+  {
+    "title": "Acción Policial",
+    "year": "2013",
+    "coverImage": "https://image.tmdb.org/t/p/original/49tAJI3EgjLUIR8BrZULTbJoHZy.jpg",
+    "video_url": "https://dl.dropbox.com/scl/fi/yw7tq1mbv9efd0cs82ri2/2013.mp4?rlkey=e70c26afe2y35k6njzvn5197z&st=v21jeb9z&dl=0"
+  },
+  {
+    "title": "karate kid",
+    "year": "2010",
+    "coverImage": "https://image.tmdb.org/t/p/original/2WK92VLKe87O7dSL5J6epFzL4EH.jpg",
+    "video_url": "https://archive.org/download/mini-espias-4-los-ladrones-del-tiempo-2011-pelicula-cuevana-3/THE%20KARATE%20KID%20%282010%29%20%E2%9C%94.mp4"
+  },
+  {
+    "title": "la venganza del dragon",
+    "year": "2009",
+    "coverImage": "https://image.tmdb.org/t/p/original/fRy3hPQc8w1ap2RWDi6e3kH3Ay8.jpg",
+    "video_url": "https://dl.dropbox.com/scl/fi/zi8rt6ips9qwiag8kleta/2009.mp4?rlkey=e846666yvz1z7l257uovgbsnq&st=7jkaredl&dl=0"
+  },
+  {
+    "title": "Una pareja explosiva 3",
+    "year": "2007",
+    "coverImage": "https://image.tmdb.org/t/p/original/2UeIKPirME0l4UeUuv5TklDezR4.jpg",
+    "video_url": "https://dl.dropbox.com/scl/fi/rbd28zd6a7tkorg2ur51h/2007.mp4?rlkey=mwkhc8tdvtt3vcz1uzzz0vg51&st=0xu41a0n&dl=0"
+  },
+  {
+    "title": "dos ladrones y medio",
+    "year": "2006",
+    "coverImage": "https://image.tmdb.org/t/p/original/m9FoeBLCMqvrR1Y4TH0KshZw7ta.jpg",
+    "video_url": "https://dl.dropbox.com/scl/fi/syv3yzqgrabom0q7fpipl/2006.mp4?rlkey=yufbhddazhwc7zijx9h5tc6mq&st=8jlbxvyc&dl=0"
+  },
+  {
+    "title": "el poder del talisman",
+    "year": "2003",
+    "coverImage": "https://image.tmdb.org/t/p/original/oQO2GQjaH2eTnW73gAXEzIDKmn4.jpg",
+    "video_url": "https://dl.dropbox.com/scl/fi/keh7w8p0b0ziuxej3k8ji/2003.mp4?rlkey=bw6nv87pqv9rtxm2yvo1cjscd&st=b3h6v5y1&dl=0"
+  },
+  {
+    "title": "Los rebeldes de Shanghai",
+    "year": "2003",
+    "coverImage": "https://image.tmdb.org/t/p/original/SlHBdGbAw7iqZ26N7SwrN6uxoI.jpg",
+    "video_url": "https://dl.dropbox.com/scl/fi/faa4hao182wqzc3j01yvp/2003.mp4?rlkey=9e9oeqgx6lxpzws8iwh3rrz5j&st=0ptbakmk&dl=0"
+  },
+  {
+    "title": "New Police Story",
+    "year": "2004",
+    "coverImage": "https://image.tmdb.org/t/p/original/ece4Ivxpt6GKVQaed9xQjKrUwun.jpg",
+    "video_url": "https://dl.dropbox.com/scl/fi/33lymayy6mqqrxo7dtjur/2004.mp4?rlkey=qoqhqxu6mwlir3ww12570dqjl&st=2k3xklwe&dl=0"
+  },
+  {
+    "title": "Una pareja explosiva 2",
+    "year": "2001",
+    "coverImage": "https://image.tmdb.org/t/p/original/rqquHoHee73YSV5xqAcpEf8dU2s.jpg",
+    "video_url": "https://dl.dropbox.com/scl/fi/xfhwgknezuq2hsjaagxvn/2001.mp4?rlkey=t1non46awqr4v9mpb4ghc0dbg&st=n1txygb7&dl=0"
+  },
+  {
+    "title": "máximo rival",
+    "year": "1999",
+    "coverImage": "https://image.tmdb.org/t/p/original/wNqX7h7tXPIFPNNWulbiQC4bSp9.jpg",
+    "video_url": "https://archive.org/download/ma-ximo-rival-version-extendida-fullhd-jackie-chan/M%C3%81XIMO%20RIVAL%20%28Versi%C3%B3n%20Extendida%29%20FULLHD%20Jackie%20Chan%20.mp4"
+  },
+  {
+    "title": "quien soy?",
+    "year": "1998",
+    "coverImage": "https://image.tmdb.org/t/p/original/ckJvrWbOUrwDWT6q0sWjsUh4dBH.jpg",
+    "video_url": "https://dl.dropbox.com/scl/fi/3e4lknue4bvmddpkhcb1j/1998.mp4?rlkey=52vnmtg2hwrrp8y0t4zx9y1zf&st=qcmphbit&dl=0"
+  },
+  {
+    "title": "una pareja explosiva",
+    "year": "1998",
+    "coverImage": "https://image.tmdb.org/t/p/original/hEDCaLqmgJcQD30xaOCM5OcaQyk.jpg",
+    "video_url": "https://dl.dropbox.com/scl/fi/bh5673hqz40ijeau1nkv4/1998.mp4?rlkey=4hp81wotn0u73ujf7dbqtifa8&st=5whvghvi&dl=0"
+  },
+  {
+    "title": "Mr. Nice Guy",
+    "year": "1997",
+    "coverImage": "https://image.tmdb.org/t/p/original/wAAt2gvbkbeefzjd06GPfkdfUho.jpg",
+    "video_url": "https://archive.org/download/3l1nv3nc1bl31997/3l1nv3nc1bl31997.mp4"
+  },
+  {
+    "title": "Impacto inminente",
+    "year": "1996",
+    "coverImage": "https://image.tmdb.org/t/p/original/pjto3zbasNrpwQvHK4SzWwSecIG.jpg",
+    "video_url": "https://dl.dropbox.com/scl/fi/g6g6pxguooa3jszbgwfus/1996.mp4?rlkey=ukpvhb9r1eg9lwx19okd0n0w3&st=p6hx5mni&dl=0"
+  },
+  {
+    "title": "Masacre en Nueva York",
+    "year": "1995",
+    "coverImage": "https://image.tmdb.org/t/p/original/t3hcZ1dbeAcqPBD2XJK2OKdkgVt.jpg",
+    "video_url": "https://dl.dropbox.com/scl/fi/24qseyb25kxsiqsdpvggl/1995.mp4?rlkey=vwj96kyi6mlprk0fgc33gs1uk&st=0x9au60v&dl=0"
+  },
+  {
+    "title": "Operación trueno",
+    "year": "1995",
+    "coverImage": "https://image.tmdb.org/t/p/original/81D5xBlnTAdJs19dbkfw8eK0oWA.jpg",
+    "video_url": "https://archive.org/download/operacion-trueno-1995-jackie-chan/Operacin%20Trueno%201995%20Jackie%20Chan%20.mp4"
+  },
+  {
+    "title": "El Maestro Borracho II",
+    "year": "1994",
+    "coverImage": "https://image.tmdb.org/t/p/original/jBcsGcLuDXYQCZGEjyRd8QM0Xmm.jpg",
+    "video_url": "https://dl.dropbox.com/scl/fi/7nxbm90ohddcst6laporo/1994.mp4?rlkey=a8lbwu6f5o7lg2mpse5iwrg55&st=ddp1qq1t&dl=0"
+  },
+  {
+    "title": "City Hunter",
+    "year": "1993",
+    "coverImage": "https://image.tmdb.org/t/p/original/aGJZv8h0cJWkZB1N8P2TXJycPgN.jpg",
+    "video_url": "https://archive.org/download/c1txhun73r1993/c1txhun73r1993.mp4"
+  },
+  {
+    "title": "Supercop (Police Story 3)",
+    "year": "1992",
+    "coverImage": "https://image.tmdb.org/t/p/original/5s50xseD5p0pxLmbInAL4tGFJiT.jpg",
+    "video_url": "https://archive.org/download/peli8_202402/Police%20Story%203%201992.mkv"
+  },
+  {
+    "title": "Twin Dragons",
+    "year": "1992",
+    "coverImage": "https://image.tmdb.org/t/p/original/86oeSmgXXIoCjXXyzYq5cl5BijO.jpg",
+    "video_url": "https://archive.org/download/dr4g0n3sg3m3l051992.l4t1n0/dr4g0n3sg3m3l051992.l4t1n0.mkv"
+  },
+  {
+    "title": "La armadura de Dios 2: Operación Cóndor",
+    "year": "1991",
+    "coverImage": "https://image.tmdb.org/t/p/original/naO960vJHVeiTdAWRXQwPzXsx73.jpg",
+    "video_url": "https://archive.org/download/operacion-condor-jackie-chan/operacion%20condor%20jackie%20chan.mp4"
+  },
+  {
+    "title": "los tres dragones",
+    "year": "1988",
+    "coverImage": "https://image.tmdb.org/t/p/original/6MPDmmApFMsvurrHPZJWikelglf.jpg",
+    "video_url": "https://archive.org/download/los-tres-dragones-edicion-videoclub/Los%20Tres%20Dragones%20%28Edicion%20Videoclub%29.ia.mp4"
+  },
+  {
+    "title": "Dragons Forever",
+    "year": "1988",
+    "coverImage": "https://image.tmdb.org/t/p/original/dMDOgWnXrideroWJB8LtJF49SBk.jpg",
+    "video_url": "https://archive.org/download/L0s.Tr3s.Dr4g0n35.dvdr1p1988/L0s.Tr3s.Dr4g0n35.dvdr1p1988.mkv"
+  },
+  {
+    "title": "Armour of God",
+    "year": "1986",
+    "coverImage": "https://image.tmdb.org/t/p/original/rd6xis5CFUzXbGfEGroDrMSCKag.jpg",
+    "video_url": "https://archive.org/download/s4n0s4g4r45g0d54rm0ur/LaArmaduraDeDios-SubsLatino-By-sano_sagara.mp4"
+  },
+  {
+    "title": "Police Story",
+    "year": "1985",
+    "coverImage": "https://image.tmdb.org/t/p/original/cowPjNTci3mXasaXp0j9o54VqAW.jpg",
+    "video_url": "https://archive.org/download/jaky-chan-historia-policial-pelicula-complet/JAKY%20CHAN%20historia%20policial%20Pel%C3%ADcula%20complet.mp4"
+  },
+  {
+    "title": "Heart of Dragon",
+    "year": "1985",
+    "coverImage": "https://image.tmdb.org/t/p/original/xPh348WRhqWW8nXSwwND3d2iz21.jpg",
+    "video_url": "https://archive.org/download/xxcxr4zxnd3dr4gxnx1985/xxcxr4zxnd3dr4gxnx1985.mkv"
+  },
+  {
+    "title": "el aprendiz de kun fu",
+    "year": "1978",
+    "coverImage": "https://image.tmdb.org/t/p/original/5iaMKY9gTnDx16d5Ht9BtUDX94V.jpg",
+    "video_url": "https://archive.org/download/el-aprendiz-del-kung-fu/El%20aprendiz%20del%20kung%20fu.mp4"
+  },
+  {
+    "title": "el mono borracho en el ojo del tigre",
+    "year": "1978",
+    "coverImage": "https://image.tmdb.org/t/p/original/wNAzuEEJt3gGQOkE5aWzOANpuyD.jpg",
+    "video_url": "https://dl.dropbox.com/scl/fi/yrc3xvyue7krotilbvakk/1978.mp4?rlkey=qjkgy9mr1kyepg72wl1tnl59g&st=emc4g7co&dl=0"
+  },
+
+
+  {
+    "title": "Freaky Tales",
+    "year": "2025",
+    "coverImage": "https://image.tmdb.org/t/p/original/lo5mfglsGeMYmAkSRXs9DATNJxk.jpg",
+    "video_url": "https://pomf2.lain.la/f/t1willlx.mp4"
+  },
+  {
+    "title": "The Phoenician Scheme",
+    "year": "2025",
+    "coverImage": "https://image.tmdb.org/t/p/original/u2jxeYLXTYfu0bqJmnLGIgZswib.jpg",
+    "video_url": "https://pomf2.lain.la/f/qt6vxlf.mp4"
+  },
+  {
+    "title": "Here",
+    "year": "2024",
+    "coverImage": "https://image.tmdb.org/t/p/original/cvmNdYmu6SKTnBoxx2v2Uk1GGRd.jpg",
+    "video_url": "https://pomf2.lain.la/f/6ja7smlm.mp4"
+  },
+  {
+    "title": "Elvis",
+    "year": "2022",
+    "coverImage": "https://image.tmdb.org/t/p/original/rva3UhKaMeiB0Vej5A2pm1leX7K.jpg",
+    "video_url": "https://dl.dropbox.com/scl/fi/l4751b5kr0p1b64u2iy82/fisica.mp4?rlkey=sw83anum3d7puf2nlrzdozgp0&st=pux409tj&dl=0"
+  },
+  {
+    "title": "El peor vecino del mundo",
+    "year": "2022",
+    "coverImage": "https://image.tmdb.org/t/p/original/8bNLrZt9lrmnt6LsaGG8GfDfgYR.jpg",
+    "video_url": "https://dl.dropbox.com/scl/fi/7d41k8xuqsrocss30c1gr/fisica.mp4?rlkey=x02mgh31c8sml7htxp6ny3w6c&st=1se2u7og&dl=0"
+  },
+  {
+    "title": "Pinocchio",
+    "year": "2022",
+    "coverImage": "https://image.tmdb.org/t/p/original/76MYNTMpbiZYqzNArPXmXnPsQce.jpg",
+    "video_url": "https://pomf2.lain.la/f/bsy2pyqn.mp4"
+  },
+  {
+    "title": "Finch",
+    "year": "2021",
+    "coverImage": "https://image.tmdb.org/t/p/original/eEJtzD1F05xDipFEDY98CTH5yZn.jpg",
+    "video_url": "https://pomf2.lain.la/f/c8ro6yx.mp4"
+  },
+  {
+    "title": "Noticias del gran mundo",
+    "year": "2020",
+    "coverImage": "https://image.tmdb.org/t/p/original/8ZKTXjgIVZQ20w70jdJ9WV3A2OP.jpg",
+    "video_url": "https://pomf2.lain.la/f/lnvrfq5.mp4"
+  },
+  {
+    "title": "Greyhound",
+    "year": "2020",
+    "coverImage": "https://image.tmdb.org/t/p/original/kjMbDciooTbJPofVXgAoFjfX8Of.jpg",
+    "video_url": "https://pomf2.lain.la/f/mc9cjptw.mp4"
+  },
+  {
+    "title": "Un hermoso día en el barrio",
+    "year": "2019",
+    "coverImage": "https://image.tmdb.org/t/p/original/7ErW8cpT8d3dLHo0EwHHkRX1mhf.jpg",
+    "video_url": "https://pomf2.lain.la/f/lz7khsz3.mp4"
+  },
+  {
+    "title": "Los archivos del Pentágono",
+    "year": "2017",
+    "coverImage": "https://image.tmdb.org/t/p/original/uhUoPnkR7aAJgkQ1fq1Rm3jaenH.jpg",
+    "video_url": "https://pomf2.lain.la/f/42m19ne2.mp4"
+  },
+  {
+    "title": "El círculo",
+    "year": "2017",
+    "coverImage": "https://image.tmdb.org/t/p/original/g44zcemcLlBEiCwiJ8C3zDbldqW.jpg",
+    "video_url": "https://pomf2.lain.la/f/znsndkqv.mp4"
+  },
+  {
+    "title": "Sully",
+    "year": "2016",
+    "coverImage": "https://image.tmdb.org/t/p/original/4vs83YcJ8TsabADDtaeCJ6ZTjYY.jpg",
+    "video_url": "https://pomf2.lain.la/f/xlpgf1qe.mp4"
+  },
+  {
+    "title": "Inferno",
+    "year": "2016",
+    "coverImage": "https://image.tmdb.org/t/p/original/cnqvFvjAaV28F1tU7986VVg0WP7.jpg",
+    "video_url": "https://pomf2.lain.la/f/wvprrx07.mp4"
+  },
+  {
+    "title": "Un holograma para el rey",
+    "year": "2016",
+    "coverImage": "https://image.tmdb.org/t/p/original/nQyWmqHvmYy2u4WqufC1uASkm1Z.jpg",
+    "video_url": "https://pomf2.lain.la/f/w2xl12fp.mp4"
+  },
+  {
+    "title": "Puente de espías",
+    "year": "2015",
+    "coverImage": "https://image.tmdb.org/t/p/original/eEMHaQZGaFqvXa46cdywMDIY1Vg.jpg",
+    "video_url": "https://pomf2.lain.la/f/oe3wvu85.mp4"
+  },
+  {
+    "title": "Ithaca",
+    "year": "2015",
+    "coverImage": "https://image.tmdb.org/t/p/original/oCyNJbfZ7kQVhRyOlNcJhlsizLb.jpg",
+    "video_url": "https://pomf2.lain.la/f/hbc0i93.mp4"
+  },
+  {
+    "title": "Matando a Lincoln",
+    "year": "2013",
+    "coverImage": "https://image.tmdb.org/t/p/original/zqlOXMsJ0sSyForOe93BSfNW3Pi.jpg",
+    "video_url": "https://pomf2.lain.la/f/ox2evqwf.mp4"
+  },
+  {
+    "title": "Captain Phillips",
+    "year": "2013",
+    "coverImage": "https://image.tmdb.org/t/p/original/nCdaPtrMsJvy639Puw9LH0lKSwh.jpg",
+    "video_url": "https://archive.org/download/nuevo_202410/NUEVO5.mp4"
+  },
+  {
+    "title": "Al encuentro de Mr. Banks",
+    "year": "2013",
+    "coverImage": "https://image.tmdb.org/t/p/original/vBJ10vHEVMIJydmHbDn81wWuwjp.jpg",
+    "video_url": "https://dl.dropbox.com/scl/fi/06nn8u2f0t9zmjym5ef4f/sociales.mp4?rlkey=bedx1h25lnweowqw3379pds14&st=gvslh310&dl=0"
+  },
+  {
+    "title": "Cloud Atlas",
+    "year": "2012",
+    "coverImage": "https://image.tmdb.org/t/p/original/8naVv2Xu3rWI5JKHz0vCujx6GaJ.jpg",
+    "video_url": "https://dl.dropbox.com/scl/fi/sa078bmgkwyx0mlbgutwm/fisica.mp4?rlkey=ez7hiwmylnaldew8dd2fwp0fr&st=xep144j4&dl=0"
+  },
+  {
+    "title": "Larry Crowne",
+    "year": "2011",
+    "coverImage": "https://image.tmdb.org/t/p/original/8GDM7RqM6J1vNUdlU94rmtlNa3e.jpg",
+    "video_url": "https://pomf2.lain.la/f/gn9eja3l.mp4"
+  },
+  {
+    "title": "Tan fuerte, tan cerca",
+    "year": "2011",
+    "coverImage": "https://image.tmdb.org/t/p/original/yRZ8zTHFKBP2xsKZ7aanodHjcyI.jpg",
+    "video_url": "https://pomf2.lain.la/f/0r2h29sv.mp4"
+  },
+  {
+    "title": "Angels & Demons",
+    "year": "2009",
+    "coverImage": "https://image.tmdb.org/t/p/original/a9TpXtYMiysH8p4546uPaHRD4uf.jpg",
+    "video_url": "https://archive.org/download/nuevo_202410/NUEVO.mp4"
+  },
+  {
+    "title": "Charlie Wilson's War",
+    "year": "2007",
+    "coverImage": "https://image.tmdb.org/t/p/original/633wkKEUcUM3pcepYj2I4lFdrKA.jpg",
+    "video_url": "https://pomf2.lain.la/f/j3sxv9is.mp4"
+  },
+  {
+    "title": "El Código Da Vinci",
+    "year": "2006",
+    "coverImage": "https://image.tmdb.org/t/p/original/r5DHVCB5AV7B7GLmXMyA71Y4Yu4.jpg",
+    "video_url": "https://dl.dropbox.com/scl/fi/sxoe54a8a26ud57aljvk4/fisica.mp4?rlkey=ivxq5t6pdlxct4o8c14r11xsk&st=bpevbt5v&dl=0"
+  },
+  {
+    "title": "El expreso polar",
+    "year": "2004",
+    "coverImage": "https://image.tmdb.org/t/p/original/ja6QGEUkP8t3wjjoHYvpRStomlT.jpg",
+    "video_url": "https://pomf2.lain.la/f/ceq1yss.mp4"
+  },
+  {
+    "title": "The Terminal",
+    "year": "2004",
+    "coverImage": "https://image.tmdb.org/t/p/original/g0szJPw61Cj3sjaGsIy4aWdGZU3.jpg",
+    "video_url": "https://dl.dropbox.com/scl/fi/gmnsw6wh7rfvz4za7xetm/sociales.mp4?rlkey=6ari5vl5db2yulsdkqpfs0j3r&st=7no3o8gc&dl=0"
+  },
+  {
+    "title": "The Ladykillers",
+    "year": "2004",
+    "coverImage": "https://image.tmdb.org/t/p/original/zZtheP4Zg5L5QAbEKMLL9aWxrYn.jpg",
+    "video_url": "https://pomf2.lain.la/f/tqmj7jod.mp4"
+  },
+  {
+    "title": "Love Me Tender",
+    "year": "2004",
+    "coverImage": "https://image.tmdb.org/t/p/original/tsTl94ixFuEYWZZU2hPkJBCm2Lr.jpg",
+    "video_url": "https://pomf2.lain.la/f/w52rwkzv.mp4"
+  },
+  {
+    "title": "Atrápame si puedes",
+    "year": "2002",
+    "coverImage": "https://image.tmdb.org/t/p/original/wcWi3xIEzIjDERTZyWoqryQGURA.jpg",
+    "video_url": "https://pomf2.lain.la/f/3mk9dj46.mp4"
+  },
+  {
+    "title": "Camino a predecir",
+    "year": "2002",
+    "coverImage": "https://image.tmdb.org/t/p/original/vnYLI3BFyaHX6XHSbE6mlcK4vbR.jpg",
+    "video_url": "https://pomf2.lain.la/f/koqj36dx.mp4"
+  },
+  {
+    "title": "Náufrago",
+    "year": "2000",
+    "coverImage": "https://image.tmdb.org/t/p/original/dQs9BDmpl2VeQblj1IfC0OyYzMY.jpg",
+    "video_url": "https://archive.org/download/naufrago-2000-espanol-latino-4x-3/Naufrago%20%282000%29%20Espa%C3%B1ol%20Latino%204x3.mp4"
+  },
+  {
+    "title": "La milla verde",
+    "year": "1999",
+    "coverImage": "https://image.tmdb.org/t/p/original/fbrKZSm8Pkhll5e1tYosh56FajT.jpg",
+    "video_url": "https://dl.dropbox.com/scl/fi/ooae3nu2g7ih47ho3vxxl/verde.mp4?rlkey=nxcnvz6r7xp41jjlciqmveinm&st=xbp12uza&dl=0"
+  },
+  {
+    "title": "Tienes un e-mail",
+    "year": "1998",
+    "coverImage": "https://image.tmdb.org/t/p/original/qPINfKCNpFIosvxyrl1d1SIcV3C.jpg",
+    "video_url": "https://dl.dropbox.com/scl/fi/238039yqvafqjmll7to0k/Tu-Cine-Cl-sico-Online.mp4?rlkey=rvv5295hv6zfuea7wl5l85mw3&st=j69c107v&dl=0"
+  },
+  {
+    "title": "Salvar al soldado Ryan",
+    "year": "1998",
+    "coverImage": "https://image.tmdb.org/t/p/original/dcKfD8xWf8XnS3tHVp7v331wdNT.jpg",
+    "video_url": "https://dl.dropbox.com/scl/fi/rftmqrd8mr3rvmf687x60/1-Ryan.mp4?rlkey=kjct2qdim696a0dpmh48r3i65&st=r5sxwnh2&dl=0"
+  },
+  {
+    "title": "The Wonders",
+    "year": "1996",
+    "coverImage": "https://image.tmdb.org/t/p/original/bYxLT2H80Tyq4VhdNfVM4CibmPS.jpg",
+    "video_url": "https://dl.dropbox.com/scl/fi/dlty6yyc2v5jrnemx1oh5/The.mp4?rlkey=hk6envzljh3sxyqqe870axzr0&st=aeac4j7u&dl=0"
+  },
+  {
+    "title": "Apollo 13",
+    "year": "1995",
+    "coverImage": "https://image.tmdb.org/t/p/original/tVeKscCm2fY1xDXZk8PgnZ87h9S.jpg",
+    "video_url": "https://pomf2.lain.la/f/3m64quj2.mp4"
+  },
+  {
+    "title": "Forrest Gump",
+    "year": "1994",
+    "coverImage": "https://image.tmdb.org/t/p/original/azV6hV99lYkdhydsQbJCI6FqMl4.jpg",
+    "video_url": "https://dl.dropbox.com/scl/fi/mtruw5vpx7tryub228pih/Gump.mp4?rlkey=x871lppdfs20hpzev2rxy1sd8&st=soty0og0&dl=0"
+  },
+  {
+    "title": "Sleepless in Seattle",
+    "year": "1993",
+    "coverImage": "https://image.tmdb.org/t/p/original/3uB710J2RQXqaGFwOIewMjgca2E.jpg",
+    "video_url": "https://archive.org/download/peli8_202402/Sleepless%20in%20Seattle%201993.mp4"
+  },
+  {
+    "title": "Philadelphia",
+    "year": "1993",
+    "coverImage": "https://image.tmdb.org/t/p/original/tFe5Yoo5zT495okA49bq1vPPkiV.jpg",
+    "video_url": "https://pomf2.lain.la/f/lcb8rz8o.mp4"
+  },
+  {
+    "title": "Ellas dan el golpe",
+    "year": "1992",
+    "coverImage": "https://image.tmdb.org/t/p/original/dbJ3RxejRjRnAXtcc9Q4vq9ZF4a.jpg",
+    "video_url": "https://dl.dropbox.com/scl/fi/3p9830awlfyyd0cqv8d6u/lengua.mp4?rlkey=c0qoq1ohp88lqjpmfc84wfutt&st=qsra4qyg&dl=0"
+  },
+  {
+    "title": "Radio Flyer",
+    "year": "1992",
+    "coverImage": "https://image.tmdb.org/t/p/original/gpdSwBhhs6VOmaSd3txn5cxRU0H.jpg",
+    "video_url": "https://pomf2.lain.la/f/8ynmgxgl.mp4"
+  },
+  {
+    "title": "La hoguera de las vanidades",
+    "year": "1990",
+    "coverImage": "https://image.tmdb.org/t/p/original/4ZZ5tuj9XZCNDHb4sTFwYnIe53m.jpg",
+    "video_url": "https://dl.dropbox.com/scl/fi/a7ehfatz8lkx1g11z93dl/fisica.mp4?rlkey=npltrl9l9te86m06enjr5l0u9&st=11202yw2&dl=0"
+  },
+  {
+    "title": "Joe Versus the Volcano",
+    "year": "1990",
+    "coverImage": "https://image.tmdb.org/t/p/original/8Fw1a4Jb1vnukNG5d4V1c6ulKoF.jpg",
+    "video_url": "https://pomf2.lain.la/f/aj40ocg.mp4"
+  },
+  {
+    "title": "Socios y sabuesos",
+    "year": "1989",
+    "coverImage": "https://image.tmdb.org/t/p/original/mPRTuakCxvN5hm20vPHzSgmB52n.jpg",
+    "video_url": "https://pomf2.lain.la/f/omnlxq89.mp4"
+  },
+  {
+    "title": "No mataras... al vecino",
+    "year": "1989",
+    "coverImage": "https://image.tmdb.org/t/p/original/tRPXllE8ktssheL8yEAKwTGRDMk.jpg",
+    "video_url": "https://pomf2.lain.la/f/m66gl2gv.mp4"
+  },
+  {
+    "title": "Big",
+    "year": "1988",
+    "coverImage": "https://image.tmdb.org/t/p/original/dBuSKD60sCtLEOFH4P706h46fCu.jpg",
+    "video_url": "https://pomf2.lain.la/f/6kcwhnt.mp4"
+  },
+  {
+    "title": "Lo que cuenta es el final",
+    "year": "1988",
+    "coverImage": "https://image.tmdb.org/t/p/original/5quqmjdSh7CQ2KUXtLzcKL4BE87.jpg",
+    "video_url": "https://dl.dropbox.com/scl/fi/ntr2nujpmahhneixhocls/sociales.mp4?rlkey=5viz60ex8fqnimdsu8fawwzql&st=y1uck3l9&dl=0"
+  },
+  {
+    "title": "Dos sabuesos despistados",
+    "year": "1987",
+    "coverImage": "https://image.tmdb.org/t/p/original/qH1GfeRmqg1jDiKiC5DVETWF1ao.jpg",
+    "video_url": "https://pomf2.lain.la/f/oscqeflh.mp4"
+  },
+  {
+    "title": "esta casa es una ruina",
+    "year": "1986",
+    "coverImage": "https://image.tmdb.org/t/p/original/1BdmGWfd2G7t54zYE4kixlmdhWj.jpg",
+    "video_url": "https://pomf2.lain.la/f/nc283dxb.mp4"
+  },
+  {
+    "title": "Nada en común",
+    "year": "1986",
+    "coverImage": "https://image.tmdb.org/t/p/original/jkDVX1JE24wZhhBUosIke8R9uFr.jpg",
+    "video_url": "https://pomf2.lain.la/f/gk0ebjab.mp4"
+  },
+  {
+    "title": "Mil veces adios",
+    "year": "1986",
+    "coverImage": "https://image.tmdb.org/t/p/original/b4rctm0L0T6sjT3rIZFax8r4ZCs.jpg",
+    "video_url": "https://pomf2.lain.la/f/h468h62.mp4"
+  },
+  {
+    "title": "El hombre de un zapato rojo",
+    "year": "1985",
+    "coverImage": "https://image.tmdb.org/t/p/original/3ZhLX07RossQA6seZeljyOmRD5K.jpg",
+    "video_url": "https://pomf2.lain.la/f/8okh5usw.mp4"
+  },
+  {
+    "title": "Volunteers",
+    "year": "1985",
+    "coverImage": "https://image.tmdb.org/t/p/original/alAMdIw6n0GwHbFxRb9aknBy6tp.jpg",
+    "video_url": "https://pomf2.lain.la/f/83momaeg.mp4"
+  },
+  {
+    "title": "Un, dos, tres... splash",
+    "year": "1984",
+    "coverImage": "https://image.tmdb.org/t/p/original/3hWTdbCsIega1LEsjiuO9Eu7eWm.jpg",
+    "video_url": "https://pomf2.lain.la/f/5s77fbg.mp4"
+  },
+  {
+    "title": "Despedida de soltero",
+    "year": "1984",
+    "coverImage": "https://image.tmdb.org/t/p/original/4NZG6nbzcQSbROmXKbVgntoAQne.jpg",
+    "video_url": "https://pomf2.lain.la/f/brykzia.mp4"
+  },
+  {
+    "title": "El umbral del juego",
+    "year": "1982",
+    "coverImage": "https://image.tmdb.org/t/p/original/bLqwH48rVVyUxCqg0dwl0JdntNZ.jpg",
+    "video_url": "https://pomf2.lain.la/f/69091ysd.mp4"
+  },
+  {
+    "title": "Él sabe que estás solo",
+    "year": "1980",
+    "coverImage": "https://image.tmdb.org/t/p/original/z55hZQZic2xYFJGjFPs13rqcTBo.jpg",
+    "video_url": "https://pomf2.lain.la/f/sx8694cq.mp4"
+  },
 
   
   
