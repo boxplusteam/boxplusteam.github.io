@@ -39,7 +39,13 @@
       "nombre": "Peticiones",
       "url": "https://raw.githubusercontent.com/Icastresana/lista1/main/peticiones",
       "tipo": "m3u"
+    },
+    {
+      "nombre": "new acestream",
+      "url": "https://raw.githubusercontent.com/titoflorenn/MisterChire-AcestreamLista/refs/heads/main/canales.m3u",
+      "tipo": "m3u"
     }
+    
   ],
   "agenda_eventos": [
     {
